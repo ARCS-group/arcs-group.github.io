@@ -7,6 +7,8 @@
   If the page sets `section-dates: true`, the span from the oldest to the
   newest paper in the list is shown under the section's heading ("2019–2025").
   Add `ongoing=true` for a topic still in progress ("2021–present").
+  Set `pub-numbers: false` on a page whose text links papers by name, to drop
+  the [1], [2], ... labels from its keyed lists.
 {% endcomment %}
 {% assign highlighted_names = "" %}
 {% assign pp_latest = 0 %}
@@ -37,7 +39,7 @@
 {% if page.section-dates and pp_latest > 0 %}
 <p class="research-section-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i>{% if include.ongoing %}{{ pp_earliest }}&ndash;present{% elsif pp_earliest == pp_latest %}{{ pp_latest }}{% else %}{{ pp_earliest }}&ndash;{{ pp_latest }}{% endif %}</p>
 {% endif %}
-<details class="research-publications project-pubs{% if include.keys %} is-numbered{% endif %}">
+<details class="research-publications project-pubs{% if include.keys and page.pub-numbers != false %} is-numbered{% endif %}">
   <summary>Relevant publications</summary>
   <div class="publications-container">
     {{ pp_items }}

@@ -4,6 +4,7 @@ title: "Foundations of Multi-Agent Path Finding"
 permalink: /mapf/
 updated: November 2026
 section-dates: true
+pub-numbers: false
 share-description: "We aim to develop principled algorithms to solve challenging MAPF instances via a variety of AI and optimization technologies, such as constraint reasoning, heuristic search, stochastic local search, and machine learning."
 ---
 
@@ -106,6 +107,11 @@ We combine learned policies with heuristic search to make them more reliable,
 scale them to warehouses with thousands of robots,
 and train single policies that generalize across different maps and tasks.
 
+<div class="research-highlight" markdown="1">
+**Highlights.** Our scalable imitation-learning planner, [SILLM](https://diligentpanda.github.io/SILLM/), coordinates up to **10,000 agents**
+and improves average throughput by **137.7%** and **16.0%** over the best learning-based and search-based baselines, respectively.
+</div>
+
 {% include project-pubs.html tags="mapf-policy" ongoing=true %}
 
 
@@ -165,10 +171,10 @@ Introducing admissible heuristics to guide the high-level search of CBS can sign
 Introducing more informed but potentially inadmissible heuristics to guide the high-level search of bounded-suboptimal CBS with Explicit Estimation Search can further reduce the size of its search tree and its runtime.           
 
 <div class="research-highlight" markdown="1">
-**Highlights.** The addition of the admissible heuristics proposed in [2] can 
+**Highlights.** The addition of our admissible [WDG heuristics](/publications/LiIJCAI19) can 
 reduce the number of expanded nodes and runtime of CBS by up to **a factor of 50** and 
 thus can handle up to **3 times more agents** than possible before within one minute.
-The bounded-suboptimal MAPF algorithm proposed in [4] can 
+Our bounded-suboptimal MAPF algorithm [EECBS](/publications/LiAAAI21eecbs) can 
 find solutions that are **provably at most 2% worse than optimal** with **1,000 agents** in one minute, 
 while, on the same map, state-of-the-art optimal algorithms can handle at most 200 agents.
 </div>
@@ -186,7 +192,7 @@ The symmetry arises commonly in practice and can produce an exponential explosio
 To break symmetries, we propose a variety of constraint-based reasoning techniques to detect the symmetries as they arise and to efficiently eliminate, in a single branching step, all permutations of two currently assigned but pairwise incompatible paths.     
  
 <div class="research-highlight" markdown="1">
-**Highlights.** The addition of the symmetry-reasoning techniques proposed in [3] can 
+**Highlights.** The addition of our [pairwise symmetry reasoning](/publications/LiAIJ21) can 
 reduce the number of expanded nodes and runtime of the optimal algorithm CBS by up to **4 orders of magnitude** and 
 thus can handle up to **30 times more agents** than possible before within one minute.
 </div>
@@ -211,12 +217,12 @@ for much faster search.
 
 ## Other Directions in MAPF
 **Strategic agents.** When agents are self-interested, they may misreport their goals to obtain better paths.
-We design scalable mechanisms that keep agents truthful while still using fast approximate MAPF solvers [1].
+We design [scalable mechanisms](/publications/FriedrichIJCAI24) that keep agents truthful while still using fast approximate MAPF solvers.
 
 **Evaluating MAPF algorithms.** Fixed, human-designed benchmark maps can miss failure cases
 and bias comparisons between algorithms.
-We use quality-diversity search to automatically generate diverse benchmark maps
-that evaluate MAPF algorithms more thoroughly [2].
+Our framework [QD-MAPPER](https://airtclick.github.io/qdmapper/) uses quality-diversity search to automatically generate diverse benchmark maps
+that evaluate MAPF algorithms more thoroughly.
 
 {% include project-pubs.html keys="FriedrichIJCAI24,QianAAMAS26" %}
 

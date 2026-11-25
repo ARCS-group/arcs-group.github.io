@@ -4,7 +4,7 @@
   role: faculty
   webpage: https://jiaoyangli.me/
   enrollment: Assistant Professor
-  headshot: /photos/members/jiaoyangli.jpeg
+  headshot: /photos/members/jiaoyangli.jpg
   bio: Jiaoyang received a Ph.D. degree in Computer Science at University of Southern California in 2022 and 
     a B.Eng. degree from Department of Automation at Tsinghua University in 2017. 
     She is interested in a variety of topics related to Artificial Intelligence and optimization, 
@@ -69,7 +69,7 @@
   role: phd
   webpage: https://jingtianyan.github.io/
   enrollment: RI PhD, Fall 2024
-  headshot: /photos/members/jingtianyan.png
+  headshot: /photos/members/jingtianyan.jpg
   bio: Jingtian received a B.Sc. from Zhejiang University in 2020 and an M.Sc. from the Carnegie Mellon University in 2023. 
     His research interests include multi-robot coordination, autonomous exploration, and Multi-Agent Path Finding.
 
@@ -105,7 +105,7 @@
   role: masters
   webpage: https://www.linkedin.com/in/vaibhav-sanjay/
   enrollment: Master of Science in Robotics, Class 2027
-  headshot: /photos/members/vaibhavsanjay.png
+  headshot: /photos/members/vaibhavsanjay.jpg
   bio: Vaibhav received Bachelor's degrees in Computer Science and Mathematics from the University of Maryland, College 
     Park in 2025. His research interests are in multi-agent robotics, reinforcement learning, and diffusion models.
 
@@ -113,7 +113,7 @@
   role: alumnus
   webpage: https://rishi-v.github.io/
   enrollment: RI PhD, 2020-2026, now Research Scientist at Boston Dynamics
-  headshot: /photos/members/rishiveerapaneni.png
+  headshot: /photos/members/rishiveerapaneni.jpg
   bio: Rishi was co-advised with Professors Maxim Likhachev and Jiaoyang Li in the Robotics Institute at CMU and was supported by the NSF Graduate Research Fellowship. 
     His PhD work focused on scalable methods for long-horizon multi-agent motion planning leveraging the strenghts of search-based planning and machine learning.
     His work on scalable imitation learning combined with search received the Best Multi-Agent Systems Paper and Best Student Paper awards at ICRA 2025.
@@ -131,7 +131,7 @@
   role: alumnus
   webpage: https://github.com/TachikakaMin
   enrollment: Master of Science in Robotics, 2022-2023, now PhD student at USC
-  headshot: /photos/members/yimintang.png
+  headshot: /photos/members/yimintang.jpg
   bio: Yimin received a B.Eng. in Computer Science from ShanghaiTech University in 2020 
     and worked as an SDE in Microsoft AzureStack Team for a year. 
     His research is now focused on Multi-Agent Reinforcement Learning and Multi-Agent Path Finding. 

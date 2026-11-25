@@ -1,39 +1,40 @@
 {% assign preferred_name = person.preferred_name | default: person.name %}
-
-{% assign preferred_name = person.preferred_name | default: person.name %}
 {% assign person_pubs = site.data.pubs | where: "authors", person.name %}
 
-
-<div class="member-card">
+<article class="member-card">
     {% if person.headshot %}
         <div class="member-photo">
-            {% if person.webpage %}
-                <a href="{{ person.webpage }}">
-                    <img src="{{ person.headshot }}" alt="{{ preferred_name }}" loading="lazy" decoding="async" />
-                </a>
-            {% else %}
+            {% if person.webpage %}<a href="{{ person.webpage }}" tabindex="-1" aria-hidden="true">{% endif %}
                 <img src="{{ person.headshot }}" alt="{{ preferred_name }}" loading="lazy" decoding="async" />
-            {% endif %}
+            {% if person.webpage %}</a>{% endif %}
         </div>
     {% endif %}
 
     <div class="member-content">
         <div class="member-header">
-            {% if person.webpage %}
-                <a class="member-name" href="{{ person.webpage }}">{{ preferred_name }}</a>
-            {% else %}
-                <span class="member-name">{{ preferred_name }}</span>
-            {% endif %}
-            <span class="member-enrollment">{{ person.enrollment }}</span>
+            <h3 class="member-name-heading">
+                {% if person.webpage %}
+                    <a class="member-name" href="{{ person.webpage }}">{{ preferred_name }}</a>
+                {% else %}
+                    <span class="member-name">{{ preferred_name }}</span>
+                {% endif %}
+            </h3>
+            <p class="member-enrollment">{{ person.enrollment }}</p>
         </div>
 
         <p class="member-bio">
             {{ person.bio }}
         </p>
 
+        {% if person.webpage %}
+            <a class="member-website" href="{{ person.webpage }}">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>Website
+            </a>
+        {% endif %}
+
         {% if person.role != "faculty" and person_pubs.size > 0 %}
-            <details class="member-publications">
-                <summary class="member-publications-summary">Publications</summary>
+            <details class="research-publications member-publications">
+                <summary>Publications</summary>
                 {% assign highlighted_names = person.name %}
                 <ul class="member-publications-list">
                     {% for pub in person_pubs %}
@@ -43,4 +44,4 @@
             </details>
         {% endif %}
     </div>
-</div>
+</article>

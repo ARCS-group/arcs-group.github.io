@@ -4,24 +4,31 @@ title: Members
 permalink: /members/
 ---
 
-<div class="page-wrapper">
-  <h1>ARCS Lab Members</h1>
+{% assign roles_order = "faculty, postdoc, phd, masters, undergrad, visitor, alumnus" | split: ", " %}
+{% assign grouped_members = site.data.people | group_by: "role" %}
 
-  <div class="info-wrapper">
-    A summary of each member’s ongoing research can be found
-    <a href="/files/jiaoyangli/ARCS-2024-Orientation-Poster.pdf">here</a>.
-    <span class="info-wrapper-note">Updated: August 2024</span>
-  </div>
+<div class="page-wrapper members-page">
+  <header class="research-hero">
+    <p class="research-eyebrow">ARCS Lab · People</p>
+    <h1>Lab Members</h1>
+    <p class="research-lead">
+      Meet the people of the ARCS Lab at the Carnegie Mellon University Robotics Institute.
+    </p>
+    <a class="research-poster" href="/files/jiaoyangli/ARCS-2024-Orientation-Poster.pdf">
+      <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+      <span>
+        <strong>Each member's ongoing research</strong>
+        <small>Updated August 2024</small>
+      </span>
+      <i class="fa-solid fa-arrow-right research-poster-arrow" aria-hidden="true"></i>
+    </a>
+  </header>
 
-  {% assign roles_order = "faculty, postdoc, phd, masters, undergrad, visitor, alumnus" | split: ", " %}
-  {% assign grouped_members = site.data.people | group_by: "role" %}
-
-  <nav class="page-nav">
+  <nav class="page-nav research-nav" aria-label="Member groups">
     {% for role in roles_order %}
       {% assign group = grouped_members | where: "name", role | first %}
       {% if group %}
-        {% assign display_name = site.role_display_names[group.name] | default: group.name %}
-        <a href="#{{ role }}">{{ display_name }}</a>
+        <a href="#{{ role }}">{{ site.role_display_names[group.name] | default: group.name }}</a>
       {% endif %}
     {% endfor %}
   </nav>
@@ -29,15 +36,14 @@ permalink: /members/
   {% for role in roles_order %}
     {% assign group = grouped_members | where: "name", role | first %}
     {% if group %}
-      {% assign display_name = site.role_display_names[group.name] | default: group.name %}
-      <section class="member-group">
-        <h2 id="{{ role }}">{{ display_name }}</h2>
-        {% for person in group.items %}
-          {% include person.html %}
-        {% endfor %}
+      <section class="member-group" id="{{ role }}">
+        <h2>{{ site.role_display_names[group.name] | default: group.name }}</h2>
+        <div class="member-grid">
+          {% for person in group.items %}
+            {% include person.html %}
+          {% endfor %}
+        </div>
       </section>
     {% endif %}
   {% endfor %}
 </div>
-
-

@@ -1041,6 +1041,7 @@
   venue: AAAI
   pages: 11578-11585
   year: 2023
+  thumbnail: /files/jiaoyangli/images/PSL-crosswalk-loop.mp4
   doi: 10.1609/aaai.v37i10.26368
   tags: [traffic, mamp]
   links:
@@ -1081,6 +1082,7 @@
   venue: SoCS
   pages: 190-198
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/VaramballySoCS22.jpg
   doi: 10.1609/socs.v15i1.21767
   tags: [warehouse, mamp]
 
@@ -1118,6 +1120,7 @@
   venue: ICRA
   pages: 10731-10737
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhongICRA22.mp4
   doi: 10.1109/ICRA46639.2022.9812020
 
 - key: ZhangAAMAS22
@@ -1198,6 +1201,7 @@
   venue: IJCAI
   pages: 4127-4135
   year: 2021
+  thumbnail: /files/jiaoyangli/images/lns-framework.png
   doi: 10.24963/ijcai.2021/568
   links:
     Code: https://github.com/Jiaoyang-Li/MAPF-LNS
@@ -1214,6 +1218,7 @@
   venue: ICAPS
   pages: 477-485
   year: 2021
+  thumbnail: /files/jiaoyangli/images/flatland.mp4
   award: "Winner of the NeurIPS'20 Flatland Challenge; ICAPS Best System Demonstration Award"
   doi: 10.1609/icaps.v31i1.15994
   tags: [traffic]
@@ -1234,6 +1239,7 @@
   venue: ICAPS
   pages: 385-395
   year: 2021
+  tags: [mapf]
   doi: 10.1609/icaps.v31i1.15984
 
 - key: LiAAAI21eecbs
@@ -1253,6 +1259,7 @@
   venue: AAAI
   pages: 11272-11281
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI21lifelong.mp4
   doi: 10.1609/aaai.v35i13.17344
   links:
     Code: https://github.com/Jiaoyang-Li/RHCR
@@ -1271,6 +1278,7 @@
   venue: AAAI
   pages: 11237-11245
   year: 2021
+  thumbnail: /files/jiaoyangli/images/3Dmaze.mp4
   doi: 10.1609/aaai.v35i13.17340
   tags: [mamp]
   links:
@@ -1379,6 +1387,7 @@
   venue: IJCAI
   pages: 4084-4090
   year: 2020
+  tags: [mapf]
   doi: 10.24963/ijcai.2020/565
   links:
     Code: https://github.com/eli-b/idcbs
@@ -1422,6 +1431,7 @@
   venue: AAMAS
   pages: 726-734
   year: 2020
+  thumbnail: /files/jiaoyangli/images/formation-tight-4x.mp4
   publisher: https://dl.acm.org/doi/abs/10.5555/3398761.3398848
   links:
     Slides: /files/slides/AAMAS20-MAiF.pdf
@@ -1458,6 +1468,7 @@
   venue: IJCAI
   pages: 442-449
   year: 2019
+  thumbnail: /files/jiaoyangli/images/heuristics.png
   doi: 10.24963/ijcai.2019/63
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1474,6 +1485,7 @@
   authors: [Jiaoyang Li, Han Zhang, Mimi Gong, Zi Liang, Weizi Liu, Zhongyi Tong, Liangchen Yi, Robert Morris, Corina Pasareanu, Sven Koenig]
   venue: AIAA
   year: 2019
+  thumbnail: /files/jiaoyangli/images/airport-2x.mp4
   doi: 10.2514/6.2019-2930
   tags: [traffic]
   links:
@@ -1485,6 +1497,8 @@
   venue: SoCS
   pages: 151-159
   year: 2019
+  thumbnail: /files/jiaoyangli/images/benchmark.png
+  tags: [mapf]
   doi: 10.1609/socs.v10i1.18510
 
 - key: LiICAPS19fastmap
@@ -1493,6 +1507,7 @@
   venue: ICAPS
   pages: 273-278
   year: 2019
+  thumbnail: /files/jiaoyangli/images/3d-fastmap.png
   doi: 10.1609/icaps.v29i1.3488
   links:
     Slides: /files/slides/ICAPS19-FastMap.pdf
@@ -1503,6 +1518,7 @@
   venue: ICAPS
   pages: 279-283
   year: 2019
+  tags: [mapf]
   doi: 10.1609/icaps.v29i1.3487
   links:
     Poster: /files/posters/disjoint-poster.pdf
@@ -1522,6 +1538,7 @@
   venue: AAAI
   pages: 6087-6095
   year: 2019
+  thumbnail: /files/jiaoyangli/images/rectangle.png
   doi: 10.1609/aaai.v33i01.33016087
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1539,6 +1556,7 @@
   venue: AAAI
   pages: 7627-7634
   year: 2019
+  thumbnail: /files/jiaoyangli/images/large-agent.png
   doi: 10.1609/aaai.v33i01.33017627
   tags: [mamp]
   links:

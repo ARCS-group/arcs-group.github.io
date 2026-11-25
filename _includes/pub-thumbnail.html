@@ -4,7 +4,10 @@
   {% assign pub_link = "/publications/" | append: pub.key %}
 {% endif %}
 
-<div class="pub-item pub-entry">
+{% capture pub_search %}{{ pub.title }} {{ pub.authors | join: " " }} {{ site.data.venues[pub.venue].name | default: pub.venue }} {{ site.data.venues[pub.venue].short_name }} {{ pub.year }} {{ pub.award }}{% endcapture %}
+<div class="pub-item pub-entry"
+     data-tags="{{ pub.tags | join: ' ' }}"
+     data-search="{{ pub_search | strip_newlines | downcase | escape }}">
     <!-- Left Column - Thumbnail -->
     <div class="pub-thumbnail">
       <a href="{{ pub_link }}">
@@ -28,7 +31,7 @@
         <h3 class="pub-title">
             <a class="pub-title-link" href="{{ pub_link }}">{{ pub.title }}</a>.
             {% if pub.award %}
-                <span class="pub-award">({{ pub.award }})</span>
+                <span class="pub-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i>{{ pub.award }}</span>
             {% endif %}
         </h3>
         <p class="pub-authors">

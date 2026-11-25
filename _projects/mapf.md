@@ -146,7 +146,7 @@ solve 80% of the most challenging instances in the MAPF benchmark suite
 (while previously the best suboptimal algorithms solve at most 65%), and 
 improve the solution quality by up to 36 times. 
 
-{% include project-pubs.html keys="LiIJCAI21,LiAAAI22,LiICAPS21,HuangAAAI22,XuIROS22,TanSoCS25,JiangSoCS24" ongoing=true %}
+{% include project-pubs.html keys="LiIJCAI21,LiAAAI22,LiICAPS21,HuangAAAI22,XuIROS22,LamICAPS23,TanSoCS25,JiangSoCS24" ongoing=true %}
 
 
 ---------------------
@@ -179,7 +179,7 @@ find solutions that are **provably at most 2% worse than optimal** with **1,000 
 while, on the same map, state-of-the-art optimal algorithms can handle at most 200 agents.
 </div>
 
-{% include project-pubs.html keys="FelnerICAPS18,LiIJCAI19,LiAAAI19large,LiAAAI21eecbs,TangIROS25decbs,ChanSoCS25" %}
+{% include project-pubs.html keys="FelnerICAPS18,LiIJCAI19,LiAAAI19large,ChanWoMAPF20,LiAAAI21eecbs,ChanAAAI22,TangIROS25decbs,ChanSoCS25" %}
 
 
 ---------------------
@@ -224,6 +224,6 @@ and bias comparisons between algorithms.
 Our framework [QD-MAPPER](https://airtclick.github.io/qdmapper/) uses quality-diversity search to automatically generate diverse benchmark maps
 that evaluate MAPF algorithms more thoroughly.
 
-{% include project-pubs.html keys="FriedrichIJCAI24,QianAAMAS26" %}
+{% include project-pubs.html keys="QianAAMAS26,FriedrichIJCAI24,AtzmonAIJ23,LeetAAAI22,ZhangHPLAN21,AtzmonIJCAI20,MaIJCAI18" %}
 
-<!-- Other methods: hierarchical mapf, incremental CBS, flex distribution -->
+<!-- Other methods: incremental CBS -->

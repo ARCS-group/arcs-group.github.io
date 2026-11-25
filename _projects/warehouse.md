@@ -41,7 +41,7 @@ which can generate task assignments that eventually lead to costly collision-fre
 We develop a variety of combined task and path planning algorithms with different properties
 (e.g., optimal, bounded-suboptimal, complete, or capable of handling time-window constraints) that suit different scenarios.
 
-{% include project-pubs.html keys="TangSoCS24,HuangICAPS23,XuIROS22,ZhongICRA22,Haghani21,LiuAAMAS19,MaAAMAS17" %}
+{% include project-pubs.html keys="TangSoCS24,TangMRS23,HuangICAPS23,XuIROS22,ZhongICRA22,Haghani21,LiuAAMAS19,MaAAMAS17" %}
 
 
 ## Scalability and Solution Quality
@@ -77,7 +77,7 @@ Our follow-up work [SILLM](https://diligentpanda.github.io/SILLM/) further impro
   </figure>
 </div>
 
-{% include project-pubs.html keys="Jiang2026MDPIBT,JiangICRA25,JiangSoCS24,ChenAAAI24,LiAAAI21lifelong" ongoing=true %}
+{% include project-pubs.html keys="Jiang2026MDPIBT,JiangICRA25,JiangSoCS24,WangICAPS24mapf3d,ChenAAAI24,LiAAAI21lifelong" ongoing=true %}
 
 
 ## Combined Planning and Execution

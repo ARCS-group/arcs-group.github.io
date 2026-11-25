@@ -79,4 +79,4 @@ so that the robots can execute them asynchronously and robustly under uncertaint
 Building on this, [Prompt-to-Product](https://prompt2product.github.io/) turns a natural-language prompt into a physically buildable
 LEGO design and constructs it with a bimanual robot system.
 
-{% include project-pubs.html keys="LiuRAM26,HuangRSS25,ZhangAR23,Chen22" ongoing=true %}
+{% include project-pubs.html keys="LiuRAM26,HuangRSS25,ZhangAR23,ZhangCASE22,Chen22" ongoing=true %}

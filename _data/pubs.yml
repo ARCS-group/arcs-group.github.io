@@ -946,6 +946,7 @@
   venue: MRS
   pages: 8-14
   year: 2023
+  tags: [warehouse]
   doi: 10.1109/MRS60187.2023.10416794
   award: Best Paper Finalist
   links:
@@ -959,6 +960,7 @@
   volume: 322,
   pages: 103950
   year: 2023
+  tags: [mapf]
   doi: 10.1016/j.artint.2023.103950
 
 - key: ZhangIJCAI23
@@ -984,6 +986,7 @@
   venue: ICAPS
   pages: 254-258
   year: 2023
+  tags: [mapf]
   doi: 10.1609/icaps.v33i1.27202
   links:
     Code: https://github.com/ed-lam/bcp-mapf
@@ -1069,6 +1072,7 @@
   venue: CASE
   pages: 2102-2109
   year: 2022
+  tags: [arm]
   doi: 10.1109/CASE49997.2022.9926661
 
 - key: VaramballySoCS22
@@ -1151,6 +1155,7 @@
   venue: AAAI
   pages: 9386-9395
   year: 2022
+  tags: [mapf]
   doi: 10.1609/aaai.v36i9.21170
 
 - key: ChanAAAI22
@@ -1159,6 +1164,7 @@
   venue: AAAI
   pages: 9313-9322
   year: 2022
+  tags: [mapf]
   doi: 10.1609/aaai.v36i9.21162
 
 - key: Chen22
@@ -1286,6 +1292,7 @@
   authors: [Han Zhang, Mingze Yao, Ziang Liu, Jiaoyang Li, Lucas Terr, Shao-Hung Chan, T. K. Satish Kumar, Sven Koenig]
   venue: ICAPS Workshop on Hierarchical Planning
   year: 2021
+  tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/2021-HPLAN.pdf
   short_version:
@@ -1337,6 +1344,7 @@
   authors: [Shao-Hung Chan, Jiaoyang Li, Daniel Harabor, Peter J. Stuckey, Graeme Gange, Liron Cohen, Sven Koenig]
   venue: IJCAI Workshop on Multi-Agent Path Finding
   year: 2020
+  tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/ChanWoMAPF20.pdf
   bib: >
@@ -1353,6 +1361,7 @@
   venue: IJCAI
   pages: 4062-4068
   year: 2020
+  tags: [mapf]
   doi: 10.24963/ijcai.2020/562
   links:
     IJCAI long talk: https://www.ijcai.org/proceedings/2020/video/26952
@@ -1558,6 +1567,7 @@
   venue: IJCAI
   pages: 417-423
   year: 2018
+  tags: [mapf]
   publisher: https://dl.acm.org/doi/abs/10.5555/3304415.3304475
   short_version:
     venue: AAMAS

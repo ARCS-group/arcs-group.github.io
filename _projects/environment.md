@@ -3,6 +3,7 @@ layout: research-area
 title: "Environment Optimization for Multi-Agent Systems"
 heading: "Environment Optimization for Fostering Agent Collaboration"
 permalink: /envopt/
+updated: May 2025
 share-description: "Rather than only improving agents' algorithms under fixed environmental settings, we optimize the environment itself to enhance multi-agent performance."
 ---
 

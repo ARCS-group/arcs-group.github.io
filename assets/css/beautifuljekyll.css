@@ -2298,6 +2298,15 @@ pre {
 .research-detail .research-hero {
   padding-top: 0.75rem;
 }
+.research-detail .research-hero h1 {
+  margin-bottom: 0.4rem;
+}
+.research-updated {
+  margin: 0;
+  font-family: var(--header-font);
+  font-size: 0.85rem;
+  color: var(--ra-muted);
+}
 .research-body {
   line-height: 1.7;
   color: #374151;
@@ -2316,6 +2325,15 @@ pre {
   padding-bottom: 0.5rem;
   border-bottom: 2px solid #111827;
   font-size: 1.6rem;
+}
+.research-section-date {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: -0.6rem 0 0.9rem 0;
+  font-family: var(--header-font);
+  font-size: 0.8rem;
+  color: var(--ra-muted);
 }
 .research-body h5 {
   margin-top: 1.5rem;
@@ -2359,6 +2377,36 @@ pre {
   font-family: var(--header-font);
   font-weight: 600;
   color: #374151;
+}
+.research-figure {
+  clear: both;
+  margin: 1.25rem auto 1.5rem auto;
+  text-align: center;
+}
+.research-figure img,
+.research-figure video {
+  display: block;
+  margin: 0 auto;
+}
+.research-figure figcaption {
+  margin-top: 0.5rem;
+}
+.research-highlight {
+  display: flow-root;
+  margin: 1rem 0 1.25rem 0;
+  padding: 0.85rem 1.1rem;
+  border-left: 3px solid var(--ra-accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--ra-accent-soft);
+  color: #1f2937;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+.research-highlight p {
+  margin: 0;
+}
+.research-highlight strong:first-child {
+  color: var(--ra-accent);
 }
 .project-pubs {
   clear: both;

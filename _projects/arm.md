@@ -2,6 +2,7 @@
 layout: research-area
 title: "Multi-Arm Assembly and Coordination"
 permalink: /arm/
+updated: September 2022
 share-description: "We aim to develop combined task planning, motion planning, and execution frameworks to jointly plan safe, low-cost plans for a team of robotic arms to perform cooperative manipulation and assembly."
 ---
 

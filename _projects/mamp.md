@@ -2,6 +2,7 @@
 layout: research-area
 title: "Planning for Complex Robot Teams"
 permalink: /mamp/
+updated: May 2025
 share-description: "We aim to close the gap between the abstract agent models used by MAPF and the various complex robot models needed in the real world."
 ---
 

@@ -4,7 +4,7 @@ layout: default
 {% comment %}
   Layout for the research overview pages in _projects/.
   Front matter: `title` (tab title), optional `heading` (page heading, defaults
-  to title). Pages listed in `order` get previous/next links at the bottom.
+  to title), `updated` (e.g. "November 2026"; also shown on the Research page). Pages listed in `order` get previous/next links at the bottom.
 {% endcomment %}
 {% assign order = "/mapf/,/mamp/,/warehouse/,/arm/,/envopt/,/execution/,/traffic/" | split: "," %}
 {% assign idx = -1 %}
@@ -16,6 +16,7 @@ layout: default
   <header class="research-hero">
     <p class="research-eyebrow">ARCS Lab · Research</p>
     <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.updated %}<p class="research-updated">Updated {{ page.updated }}</p>{% endif %}
   </header>
 
   <div class="research-body">
@@ -45,6 +46,15 @@ layout: default
 </div>
 
 <script>
+(function () {
+  // Move each section's year-range line (from project-pubs.html) up to
+  // sit right under that section's heading.
+  document.querySelectorAll('.research-body .research-section-date').forEach(function (d) {
+    var el = d.previousElementSibling;
+    while (el && el.tagName !== 'H2') el = el.previousElementSibling;
+    if (el) el.insertAdjacentElement('afterend', d);
+  });
+})();
 (function () {
   // Videos marked with data-src load and play only when scrolled near.
   var videos = document.querySelectorAll('.research-body video[data-src]');

@@ -5,7 +5,9 @@ permalink: /research/
 share-description: "Our research focuses on developing fundamental algorithms that enable large teams of autonomous agents to accomplish collaborative tasks intelligently in dynamic environments."
 
 # Each entry renders as one card. `video` (optional .mp4) is shown instead of
-# `image` when present. `thumb` is a small still image used for the
+# `image` when present. Dates for links to our own pages come from each page's
+# `updated:` front matter; external links can set `updated:` here.
+# `thumb` is a small still image used for the
 # home-page tiles (falls back to `image`). `pub_tags` is a comma-separated list of
 # publication tags (from _data/pubs) whose papers are listed under the card.
 areas:
@@ -23,10 +25,8 @@ areas:
     links:
       - label: Research overview on MAPF algorithms
         url: /mapf
-        updated: September 2022
       - label: Research overview on generalizing MAPF for various multi-robot systems
         url: /mamp
-        updated: May 2025
     pub_tags: mapf
 
   - id: warehouse
@@ -42,7 +42,6 @@ areas:
     links:
       - label: Research overview
         url: /warehouse
-        updated: September 2022
     pub_tags: warehouse
 
   - id: arm
@@ -62,7 +61,6 @@ areas:
         updated: January 2025
       - label: Research overview
         url: /arm
-        updated: September 2022
     pub_tags: arm
 
   - id: envopt
@@ -78,7 +76,6 @@ areas:
     links:
       - label: Research overview
         url: /envopt
-        updated: May 2025
     pub_tags: envopt-physical,envopt-virtual
 
   - id: execution
@@ -96,7 +93,6 @@ areas:
     links:
       - label: Research overview
         url: /execution
-        updated: May 2025
     pub_tags: execution
 
   - id: traffic
@@ -112,7 +108,6 @@ areas:
     links:
       - label: Research overview
         url: /traffic
-        updated: September 2022
     pub_tags: traffic
 ---
 
@@ -161,7 +156,10 @@ areas:
           {% for link in area.links %}
           <li>
             <a href="{{ link.url }}">{{ link.label }}<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-            <span class="research-link-date">Updated {{ link.updated }}</span>
+            {% assign link_page_url = link.url | append: "/" %}
+            {% assign link_page = site.pages | where: "url", link_page_url | first %}
+            {% assign link_date = link_page.updated | default: link.updated %}
+            {% if link_date %}<span class="research-link-date">Updated {{ link_date }}</span>{% endif %}
           </li>
           {% endfor %}
         </ul>

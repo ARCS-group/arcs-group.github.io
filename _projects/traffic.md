@@ -2,6 +2,7 @@
 layout: research-area
 title: "Intelligent Traffic Management"
 permalink: /traffic/
+updated: September 2022
 share-description: "We aim to develop intelligent planning systems to coordinate trains, airplanes, autonomous vehicles, etc. on complex road networks under uncertainty."
 ---
 

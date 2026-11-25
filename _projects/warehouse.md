@@ -2,6 +2,7 @@
 layout: research-area
 title: "Coordination of Large Robot Teams in Automated Warehouses"
 permalink: /warehouse/
+updated: September 2022
 share-description: "We aim to combine task planning, path planning, and execution to coordinate thousands of mobile robots to fulfill delivery tasks in automated warehouses."
 ---
 

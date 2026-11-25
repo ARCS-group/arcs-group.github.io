@@ -3,6 +3,7 @@ layout: research-area
 title: "Multi-Robot Plan Execution"
 heading: "From Plan to Reality: Robust Execution for Multi-Robot Systems"
 permalink: /execution/
+updated: May 2025
 share-description: "We aim to bridge the gap between MAPF plans and real robots by developing a robust and safe multi-robot planning and execution framework."
 ---
 

@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{% comment %}
+  Layout for the research overview pages in _projects/.
+  Front matter: `title` (tab title), optional `heading` (page heading, defaults
+  to title). Pages listed in `order` get previous/next links at the bottom.
+{% endcomment %}
+{% assign order = "/mapf/,/mamp/,/warehouse/,/arm/,/envopt/,/execution/,/traffic/" | split: "," %}
+{% assign idx = -1 %}
+{% for u in order %}{% if u == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+
+<div class="page-wrapper research-detail">
+  <a class="research-back" href="/research/"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Research Areas</a>
+
+  <header class="research-hero">
+    <p class="research-eyebrow">ARCS Lab · Research</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+  </header>
+
+  <div class="research-body">
+    {{ content }}
+  </div>
+
+  {% if idx >= 0 %}
+    {% assign prev_i = idx | minus: 1 %}
+    {% assign next_i = idx | plus: 1 %}
+    <nav class="research-pager" aria-label="Other research areas">
+      {% if prev_i >= 0 %}
+        {% assign prev_page = site.pages | where: "url", order[prev_i] | first %}
+        <a class="research-pager-prev" href="{{ prev_page.url }}">
+          <small><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Previous</small>
+          <span>{{ prev_page.heading | default: prev_page.title }}</span>
+        </a>
+      {% else %}<span></span>{% endif %}
+      {% if next_i < order.size %}
+        {% assign next_page = site.pages | where: "url", order[next_i] | first %}
+        <a class="research-pager-next" href="{{ next_page.url }}">
+          <small>Next<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></small>
+          <span>{{ next_page.heading | default: next_page.title }}</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
+</div>
+
+<script>
+(function () {
+  // Videos marked with data-src load and play only when scrolled near.
+  var videos = document.querySelectorAll('.research-body video[data-src]');
+  function start(v) {
+    v.src = v.getAttribute('data-src');
+    v.removeAttribute('data-src');
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { io.unobserve(e.target); start(e.target); }
+    });
+  }, { rootMargin: '300px' });
+  videos.forEach(function (v) { io.observe(v); });
+})();
+</script>

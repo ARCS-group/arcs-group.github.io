@@ -1,11 +1,10 @@
 ---
-layout: default
+layout: research-area
 title: "Planning for Complex Robot Teams"
 permalink: /mamp/
 share-description: "We aim to close the gap between the abstract agent models used by MAPF and the various complex robot models needed in the real world."
 ---
 
-<h1>Planning for Complex Robot Teams</h1>
 
 <div class="text-with-figure">
     <figure class="right-figure">
@@ -31,11 +30,11 @@ share-description: "We aim to close the gap between the abstract agent models us
         <figcaption>Searching in a 2D space.</figcaption>
     </div>
     <div style="min-width:310px;flex: 1;margin: 5px;">
-        <img src="/files/jiaoyangli/images/3Dmaze.gif" width="309px" alt="3D maze"/>
+        <video data-src="/files/jiaoyangli/images/3Dmaze.mp4" muted loop playsinline aria-label="3D maze" width="309px"></video>
         <figcaption>Searching in a 3D space.</figcaption>
     </div>
     <div style="min-width:310px;flex: 1;margin: 5px;">
-        <img src="/files/jiaoyangli/images/bar.gif" width="200px" alt="arm" />
+        <video data-src="/files/jiaoyangli/images/bar.mp4" muted loop playsinline aria-label="arm" width="200px"></video>
         <figcaption>Searching in a high-dimensional space (i.e., configuration space).</figcaption>
     </div>
 </div>
@@ -44,14 +43,7 @@ share-description: "We aim to close the gap between the abstract agent models us
 The agents in MAPF navigate on a general graph, which gives us the flexibility of applying MAPF algorithms to robots in 2D, 3D, and even higher-dimensional space, such as mobile robots, drones, and robotic arms. 
 The challenge is how to build such graphs and handle agents with different kinematics.
 
-{% assign target_ids = "ChenSoCS22,Chen22,ChenAAAI21robust,LiAAAI19large" | split: "," %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for id in target_ids %}
-        {% assign pub = site.data.pubs | where: "key", id | first %}
-        {% include pub-thumbnail.html %}
-    {% endfor %}
-</details>
+{% include project-pubs.html keys="ChenSoCS22,Chen22,ChenAAAI21robust,LiAAAI19large" %}
 
 ---------------------
 
@@ -70,36 +62,18 @@ We have developed MAPF-based MAMP planners that rely on the following types of s
 * Diffusion-based
 * RL-based (although, technically, this is not necessarily for motion planning)
 
-{% assign target_ids = "ShaoulICLR25,WangAAAI25,YanAAAI25,YanRAL24,ShaoulICAPS24,ShaoulSoCS24,ChenAAAI21s2m2," | split: "," %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for id in target_ids %}
-        {% assign pub = site.data.pubs | where: "key", id | first %}
-        {% include pub-thumbnail.html %}
-    {% endfor %}
-</details>
+{% include project-pubs.html keys="ShaoulICLR25,WangAAAI25,YanAAAI25,YanRAL24,ShaoulICAPS24,ShaoulSoCS24,ChenAAAI21s2m2" %}
 
 ---------------------
 
 ## Moving in formation
 <p style="text-align:center;">
-    <img src="/files/jiaoyangli/images/formation-random-4x.gif" style="max-height:150pt" alt="formation-random"/>
-    <img src="/files/jiaoyangli/images/formation-tight-4x.gif" style="max-height:150pt" alt="formation-tight"/>
-    <img src="/files/jiaoyangli/images/formation-wide-4x.gif" style="max-height:150pt" alt="formation-wide"/>
+    <video data-src="/files/jiaoyangli/images/formation-random-4x.mp4" muted loop playsinline aria-label="formation-random" style="max-height:150pt"></video>
+    <video data-src="/files/jiaoyangli/images/formation-tight-4x.mp4" muted loop playsinline aria-label="formation-tight" style="max-height:150pt"></video>
+    <video data-src="/files/jiaoyangli/images/formation-wide-4x.mp4" muted loop playsinline aria-label="formation-wide" style="max-height:150pt"></video>
 </p>
 Robots sometimes are required to move to their goal locations 
 while maintaining a desired formation (i.e., spatial pattern), 
 in order to reduce the system cost, increase the robustness and efficiency of the system. 
 
-{% assign target_ids = "LiAAMAS20" | split: "," %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for id in target_ids %}
-        {% assign pub = site.data.pubs | where: "key", id | first %}
-        {% include pub-thumbnail.html %}
-    {% endfor %}
-</details>
-
-<div style="float: right;">
-    <button onclick="location.href='/research'" type="button">Back to the Research page</button>
-</div>
+{% include project-pubs.html keys="LiAAMAS20" %}

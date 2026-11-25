@@ -1348,7 +1348,7 @@
     pages: 121-122
     url: https://doi.org/10.1609/socs.v11i1.18518
 
-- key: BoyarskiIJCAI2020
+- key: BoyarskiIJCAI20
   title: Iterative-Deepening Conflict-Based Search
   authors: [Eli Boyarski, Ariel Felner, Daniel Harabor, Peter J. Stuckey, Liron Cohen, Jiaoyang Li, Sven Koenig]
   venue: IJCAI
@@ -1360,7 +1360,7 @@
     Long talk: https://www.ijcai.org/proceedings/2020/video/26666
     Short talk: https://www.ijcai.org/proceedings/2020/video/25406
 
-- key: LiICAPS2020
+- key: LiICAPS20
   title: New Techniques for Pairwise Symmetry Breaking in Multi-Agent Path Finding
   authors: [Jiaoyang Li, Graeme Gange, Daniel Harabor, Peter J. Stuckey, Hang Ma, Sven Koenig]
   venue: ICAPS

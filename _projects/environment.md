@@ -1,13 +1,13 @@
 ---
-layout: default
+layout: research-area
 title: "Environment Optimization for Multi-Agent Systems"
+heading: "Environment Optimization for Fostering Agent Collaboration"
 permalink: /envopt/
 share-description: "Rather than only improving agents' algorithms under fixed environmental settings, we optimize the environment itself to enhance multi-agent performance."
 ---
 
-# Environment Optimization for Fostering Agent Collaboration
 
-<img src="/files/jiaoyangli/images/envopt-overview.gif" title="overview" style="float:right;width:400pt;padding-left:10px;"  alt="overview"/>
+<video data-src="/files/jiaoyangli/images/envopt-overview.mp4" muted loop playsinline aria-label="overview" style="float:right;width:400pt;padding-left:10px;"></video>
 
 While traditional research in multi-agent systems focuses on improving agents' algorithms under fixed environmental settings, 
 our team takes a complementary perspective: **We optimize the environment itself to enhance multi-agent performance**. 
@@ -96,34 +96,20 @@ This new direction raises several core research challenges:
 </p>
 
 <div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center">
-    <video height="150pt" autoplay loop controls> 
-            <source type="video/mp4" src="/files/jiaoyangli/images/human-designed-map.mp4" /> 
-        </video>
+    <video data-src="/files/jiaoyangli/images/human-designed-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
         <figcaption>(a) Traditional warehouse layout</figcaption>
 </div>
 <div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center"> 
-    <video height="150pt" autoplay loop controls> 
-        <source type="video/mp4" src="/files/jiaoyangli/images/dsage-map.mp4" /> 
-    </video>
+    <video data-src="/files/jiaoyangli/images/dsage-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
     <figcaption>(b) Optimized layout</figcaption>
 </div>
 <div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center">
-    <video height="150pt" autoplay loop controls> 
-        <source type="video/mp4" src="/files/jiaoyangli/images/NCA-map.mp4" /> 
-    </video>
+    <video data-src="/files/jiaoyangli/images/NCA-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
     <figcaption>(c) Optimized layout with patterns</figcaption>
 </div>
 <div style="clear:both;"></div>
 
-{% assign target_tag = "envopt-physical" %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for pub in site.data.pubs %}
-        {% if pub.tags contains target_tag %}
-            {% include pub-thumbnail.html %}
-        {% endif %}
-    {% endfor %}
-</details> 
+{% include project-pubs.html tags="envopt-physical" %}
 
 ---------------------
 
@@ -158,7 +144,7 @@ this virtual layer can significantly reduce traffic congestion and improve overa
 
 <div class="text-with-figure">
     <figure class="left-figure">
-        <img src="/files/jiaoyangli/images/LoRR-guidance.gif" style="width: 250pt" alt="LoRR">
+        <video data-src="/files/jiaoyangli/images/LoRR-guidance.mp4" muted loop playsinline aria-label="LoRR" style="width: 250pt"></video>
     </figure>
     <p>
         <strong>2. First place in the League of Robot Runners:</strong>
@@ -185,16 +171,4 @@ this virtual layer can significantly reduce traffic congestion and improve overa
     </p>
 </div>
 
-{% assign target_tag = "envopt-virtual" %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for pub in site.data.pubs %}
-        {% if pub.tags contains target_tag %}
-            {% include pub-thumbnail.html %}
-        {% endif %}
-    {% endfor %}
-</details> 
-
-<div style="float: right;">
-    <button onclick="location.href='/research'" type="button">Back to the Research page</button>
-</div>
+{% include project-pubs.html tags="envopt-virtual" %}

@@ -1588,7 +1588,8 @@ pre {
 .research-page,
 .members-page,
 .pubs-page,
-.home-page {
+.home-page,
+.research-detail {
   --ra-accent: #1f4acc;
   --ra-accent-soft: #eef2ff;
   --ra-border: #e6e9ef;
@@ -2271,5 +2272,194 @@ pre {
   .home-area-title {
     padding: 0.65rem 0.75rem 0.75rem 0.75rem;
     font-size: 0.85rem;
+  }
+}
+
+/* --- Research overview pages (_projects/, layout: research-area) --- */
+.research-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+  font-family: var(--header-font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ra-accent);
+  text-decoration: none;
+}
+.research-back:hover,
+.research-back:focus {
+  color: var(--ra-accent);
+  text-decoration: underline;
+}
+.research-back i {
+  font-size: 0.8em;
+}
+.research-detail .research-hero {
+  padding-top: 0.75rem;
+}
+.research-body {
+  line-height: 1.7;
+  color: #374151;
+}
+.research-body::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.research-body hr {
+  display: none;
+}
+.research-body h2 {
+  clear: both;
+  margin: 2.75rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #111827;
+  font-size: 1.6rem;
+}
+.research-body h5 {
+  margin-top: 1.5rem;
+}
+.research-body img,
+.research-body video,
+.research-body iframe {
+  max-width: 100%;
+}
+.research-body img,
+.research-body video {
+  height: auto;
+  border-radius: 6px;
+}
+.research-body video {
+  background: #f5f6f8;
+}
+.research-body iframe {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+  border: 0;
+  border-radius: 10px;
+}
+.research-body figcaption {
+  font-family: var(--header-font);
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ra-muted);
+}
+.research-body details:not(.research-publications) {
+  margin: 0.75rem 0 1.25rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ra-border);
+  border-radius: 10px;
+  background: #fafbfc;
+  font-size: 0.92rem;
+}
+.research-body details:not(.research-publications) summary {
+  cursor: pointer;
+  font-family: var(--header-font);
+  font-weight: 600;
+  color: #374151;
+}
+.project-pubs {
+  clear: both;
+  margin: 1.25rem 0 0.5rem 0;
+}
+.project-pubs .publications-container {
+  margin-top: 0.5rem;
+}
+.project-pubs .pub-item:last-child {
+  border-bottom: none;
+}
+.project-pubs.is-numbered .publications-container {
+  counter-reset: project-pub;
+}
+.project-pubs.is-numbered .pub-item {
+  counter-increment: project-pub;
+}
+.project-pubs.is-numbered .pub-title::before {
+  content: "[" counter(project-pub) "] ";
+  color: var(--ra-muted);
+  font-weight: 600;
+}
+
+.research-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  clear: both;
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ra-border);
+}
+.research-pager a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--ra-border);
+  border-radius: 12px;
+  color: #111827;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.research-pager a:hover,
+.research-pager a:focus {
+  border-color: #bfd0ff;
+  background: #f0f4ff;
+  color: #111827;
+  text-decoration: none;
+}
+.research-pager small {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--header-font);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ra-muted);
+}
+.research-pager span {
+  font-family: var(--header-font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.research-pager-next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+/* Phones: stack every figure above/below the text instead of beside it. */
+@media (max-width: 767px) {
+  .research-body img[style*="float"],
+  .research-body video[style*="float"],
+  .research-body figure.right-figure,
+  .research-body figure.left-figure,
+  .research-body div[style*="float"] {
+    float: none !important;
+    display: block;
+    width: auto !important;
+    max-width: 100% !important;
+    margin: 0 auto 1rem auto !important;
+    padding: 0 !important;
+  }
+  .research-body figure.right-figure img,
+  .research-body figure.left-figure img {
+    width: auto !important;
+    max-width: 100%;
+  }
+  .research-body div[style*="min-width"] {
+    min-width: 0 !important;
+    flex-basis: 100% !important;
+  }
+  .research-body img[height],
+  .research-body video[height] {
+    height: auto !important;
+  }
+  .research-body h2 {
+    font-size: 1.35rem;
+  }
+  .research-pager {
+    grid-template-columns: 1fr;
   }
 }

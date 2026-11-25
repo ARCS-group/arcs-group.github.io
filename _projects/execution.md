@@ -1,13 +1,13 @@
 ---
-layout: default
+layout: research-area
 title: "Multi-Robot Plan Execution"
+heading: "From Plan to Reality: Robust Execution for Multi-Robot Systems"
 permalink: /execution/
 share-description: "We aim to bridge the gap between MAPF plans and real robots by developing a robust and safe multi-robot planning and execution framework."
 ---
 
-# From Plan to Reality: Robust Execution for Multi-Robot Systems
 
-<img src="/files/jiaoyangli/images/sync-vs-async.gif" title="execution" style="float:right;width:300pt;padding-left:10px;"  alt="overview"/>
+<video data-src="/files/jiaoyangli/images/sync-vs-async.mp4" muted loop playsinline aria-label="overview" style="float:right;width:300pt;padding-left:10px;"></video>
 
 Coordinating a large team of robots for navigation tasks in a congested environment, such as automated warehouses, 
 poses a critical challenge. While current [Multi-Agent Path Finding (MAPF)](/mapf) solvers show promises 
@@ -35,15 +35,7 @@ This perspective allows us to integrate MAPF algorithms with different single-ag
 enabling MAPF to address a broader class of Multi-Agent Motion Planning problems that incorporate robot dynamics.
 See more details [here](/mamp/).
 
-{% assign target_tag = "mamp" %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for pub in site.data.pubs %}
-        {% if pub.tags contains target_tag %}
-            {% include pub-thumbnail.html %}
-        {% endif %}
-    {% endfor %}
-</details> 
+{% include project-pubs.html tags="mamp" %}
 
 ---------------------
 
@@ -101,19 +93,6 @@ whose modification will not lead to deadlocks.
 Moreover, this execution framework can be applied to various robotic systems, 
 such as mobile robots as well as robotic arms.
 
-{% assign target_tag = "execution" %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for pub in site.data.pubs %}
-        {% if pub.tags contains target_tag %}
-            {% include pub-thumbnail.html %}
-        {% endif %}
-    {% endfor %}
-</details> 
+{% include project-pubs.html tags="execution" %}
 
 [//]: # (## Scalable Physical-Based Testbed for Evaluating MAPF Plans)
-
-
-<div style="float: right;">
-    <button onclick="location.href='/research'" type="button">Back to the Research page</button>
-</div>

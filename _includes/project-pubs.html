@@ -1,0 +1,28 @@
+{% comment %}
+  "Relevant publications" toggle for the research overview pages.
+  Either list papers by key, in order (numbered [1], [2], ... so the text can
+  cite them):   {% include project-pubs.html keys="LiIJCAI21,LiAAAI22" %}
+  or by tag (every paper with any of the tags, newest first):
+                {% include project-pubs.html tags="envopt-physical,envopt-virtual" %}
+{% endcomment %}
+{% assign highlighted_names = "" %}
+<details class="research-publications project-pubs{% if include.keys %} is-numbered{% endif %}">
+  <summary>Relevant publications</summary>
+  <div class="publications-container">
+    {% if include.keys %}
+      {% assign pp_keys = include.keys | split: "," %}
+      {% for pp_key in pp_keys %}
+        {% assign pub = site.data.pubs | where: "key", pp_key | first %}
+        {% unless pub %}{% assign pub = site.data.preprints | where: "key", pp_key | first %}{% endunless %}
+        {% if pub %}{% include pub-thumbnail.html %}{% endif %}
+      {% endfor %}
+    {% else %}
+      {% assign pp_tags = include.tags | split: "," %}
+      {% for pub in site.data.pubs %}
+        {% assign pp_match = false %}
+        {% for t in pp_tags %}{% if pub.tags contains t %}{% assign pp_match = true %}{% endif %}{% endfor %}
+        {% if pp_match %}{% include pub-thumbnail.html %}{% endif %}
+      {% endfor %}
+    {% endif %}
+  </div>
+</details>

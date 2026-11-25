@@ -1,22 +1,21 @@
 ---
-layout: default
+layout: research-area
 title: "Intelligent Traffic Management"
 permalink: /traffic/
 share-description: "We aim to develop intelligent planning systems to coordinate trains, airplanes, autonomous vehicles, etc. on complex road networks under uncertainty."
 ---
 
-<h1>Intelligent Traffic Management</h1>
 
 <div id="wrapper" style="float: left; width: 25%; padding: 10px; text-align: center"> 
-    <img src="/files/jiaoyangli/images/PSL-crosswalk-loop.gif" alt="aim" style="max-height:150pt;" />
+    <video data-src="/files/jiaoyangli/images/PSL-crosswalk-loop.mp4" muted loop playsinline aria-label="aim" style="max-height:150pt;"></video>
     <figcaption>Autonomous Intersection Management</figcaption>
 </div>
 <div id="wrapper" style="float: left; width: 34.8%; padding: 10px; text-align: center"> 
-    <img src="/files/jiaoyangli/images/flatland.gif" alt="flatland" style="max-height:150pt;" />
+    <video data-src="/files/jiaoyangli/images/flatland.mp4" muted loop playsinline aria-label="flatland" style="max-height:150pt;"></video>
     <figcaption>Rail planning and replanning</figcaption>
 </div>
 <div id="wrapper" style="float: left; width: 40.2%; padding: 10px; text-align: center">
-    <img src="/files/jiaoyangli/images/airport-2x.gif" alt="airport" style="max-height:150pt;" />
+    <video data-src="/files/jiaoyangli/images/airport-2x.mp4" muted loop playsinline aria-label="airport" style="max-height:150pt;"></video>
     <figcaption>Airport surface coordination</figcaption>
 </div>
 <div style="clear:both;"></div>
@@ -44,12 +43,4 @@ deliver deadlock-free actions **in real-time** during execution that are robust 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
 </iframe>
 
-Relevant publications: 
-[1] [railway planing and replanning](/publications/LiICAPS21) (**winner of the NeurIPS'20 Flatland Challenge**),
-[2] [railway planing and replanning with MAPF and MARL](/publications/Laurent21), and
-[3] [airport taxiway planning](/publications/LiAIAA19).         
-[4] [intersection coordination for autonomous vehicles](/publications/LiAAAI23/)
-
-<div style="float: right;">
-    <button onclick="location.href='/research'" type="button">Back to the Research page</button>
-</div>
+{% include project-pubs.html keys="LiICAPS21,Laurent21,LiAIAA19,LiAAAI23" %}

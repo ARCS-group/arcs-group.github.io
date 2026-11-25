@@ -1,12 +1,11 @@
 ---
-layout: default
+layout: research-area
 title: "Foundations of Multi-Agent Path Finding"
 permalink: /mapf/
 share-description: "We aim to develop principled algorithms to solve challenging MAPF instances via a variety of AI and optimization technologies, such as constraint reasoning, heuristic search, stochastic local search, and machine learning."
 ---
-<h1>Foundations of Multi-Agent Path Finding</h1>
 
-<img src="/files/jiaoyangli/images/mapf-demo.gif" title="mapf demo" style="float:right;width:200pt;padding-left:10px;"  alt="mapf demo"/>
+<video data-src="/files/jiaoyangli/images/mapf-demo.mp4" muted loop playsinline aria-label="mapf demo" style="float:right;width:200pt;padding-left:10px;"></video>
 Recent advances in robotics have laid the foundation for building large-scale multi-agent systems. 
 A great deal of research has focused on coordinating agents to fulfill different types of tasks. 
 We focus on one fundamental task - 
@@ -106,18 +105,7 @@ The addition of the symmetry-reasoning techniques proposed in [3] can
 reduce the number of expanded nodes and runtime of the optimal algorithm CBS by up to **4 orders of magnitude** and 
 thus can handle up to **30 times more agents** than possible before within one minute.         
 
-Relevant publications: 
-[1] [rectangle symmetry](/publications/LiAAAI19symmetry), 
-[2] [corridor and target symmetries](/publications/LiICAPS20), 
-[3] [generalized rectangle, target, and corridor symmetry reasoning](/publications/LiAIJ21), 
-[4] [automatic symmetry reasoning by mutex propagation](/publications/ZhangICAPS20) (**ICAPS'20 outstanding student paper**), 
-[5] [mutex propagation for SAT-based MAPF](/publications/SurynekPRIMA20), 
-[6] [improved mutex propagation](/publications/ZhangAIJ22),
-[7] [symmetry reasoning for k-robust MAPF](/publications/ChenAAAI21robust),
-[8] [symmetry reasoning for agents of different shapes](/publications/ZhangSoCS22),
-[9] [symmetry reasoning for train-like agents](/publications/ChenSoCS22), 
-[10] [target symmetries used for MAPF with precedence constraints](/publications/ZhangAAMAS22), and
-[11] [symmetry reasoning with bounded-suboptimal CBS](/publications/LiAAAI21eecbs).
+{% include project-pubs.html keys="LiAAAI19symmetry,LiICAPS20,LiAIJ21,ZhangICAPS20,SurynekPRIMA20,ZhangAIJ22,ChenAAAI21robust,ZhangSoCS22,ChenSoCS22,ZhangAAMAS22,LiAAAI21eecbs" %}
 
 ---------------------
 
@@ -136,11 +124,7 @@ The bounded-suboptimal MAPF algorithm proposed in [4] can
 find solutions that are **provably at most 2% worse than optimal** with **1,000 agents** in one minute, 
 while, on the same map, state-of-the-art optimal algorithms can handle at most 200 agents.             
 
-Relevant publications: 
-[1] [CG heuristic for CBS](/publications/FelnerICAPS18), 
-[2] [DG and WDG heuristics for CBS](e/publications/LiIJCAI19), 
-[3] [generalized WDG heuristic for CBS with large agents](/publications/LiAAAI19large), and
-[3] [inadmissible heuristic for bounded-suboptimal CBS](/publications/LiAAAI21eecbs).
+{% include project-pubs.html keys="FelnerICAPS18,LiIJCAI19,LiAAAI19large,LiAAAI21eecbs" %}
 
 ---------------------
 
@@ -156,12 +140,7 @@ solve 80% of the most challenging instances in the MAPF benchmark suite
 (while previously the best suboptimal algorithms solve at most 65%), and 
 improve the solution quality by up to 36 times. 
 
-Relevant publications: 
-[1] [LNS for improving solution quality](/publications/LiIJCAI21),
-[2] [LNS for increasing success rates](/publications/LiAAAI22),
-[3] [LNS for railway planning and replanning](/publications/ICAPS21),
-[4] [machine learning guided LNS for MAPF](/publications/HuangAAAI22), and
-[5] [LNS for multi-agent task and path planning](/publications/XuIROS22).
+{% include project-pubs.html keys="LiIJCAI21,LiAAAI22,LiICAPS21,HuangAAAI22,XuIROS22" %}
 
 ---------------------
 
@@ -172,10 +151,7 @@ Examples include learning to generate priority orderings for prioritized plannin
 and to select subsets of agents
 and determine the stopping criterion for LNS. 
 
-Relevant publications: 
-[1] [ML-guided LNS for MAPF](/publications/HuangAAAI22),
-[2] [ML-guided prioritized planning for MAPF](/publications/ZhangSoCS22), and
-[3] [combining RL with LNS](/publications/WangAAAI25).
+{% include project-pubs.html keys="HuangAAAI22,ZhangSoCS22,WangAAAI25" %}
 
 ---------------------
 
@@ -186,18 +162,5 @@ decentralized (e.g. each agent running its own policy and communicating with a s
 fast (just the time required for a neural network inference), and 
 result in efficient paths.
 
-{% assign target_tag = "mapf-policy" %}
-<details style="margin-top: 0; margin-bottom: 0;">
-    <summary style="color: #666; font-size: 1.2em; margin-bottom: 10px;"><strong>Relevant publications</strong></summary>
-    {% for pub in site.data.pubs %}
-        {% if pub.tags contains target_tag %}
-            {% include pub-thumbnail.html %}
-        {% endif %}
-    {% endfor %}
-</details> 
-
-<div style="float: right;">
-    <button onclick="location.href='/research'" type="button">Back to the Research page</button>
-</div>
-
+{% include project-pubs.html tags="mapf-policy" %}
 <!-- Other methods: hierarchical mapf, incremental CBS, flex distribution -->

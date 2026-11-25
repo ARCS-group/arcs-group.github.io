@@ -2,7 +2,9 @@
 layout: research-area
 title: "Coordination of Large Robot Teams in Automated Warehouses"
 permalink: /warehouse/
-updated: September 2022
+updated: November 2026
+section-dates: true
+pub-numbers: false
 share-description: "We aim to combine task planning, path planning, and execution to coordinate thousands of mobile robots to fulfill delivery tasks in automated warehouses."
 ---
 
@@ -36,10 +38,10 @@ how to design the warehouse layouts.
 Automated warehousing systems need to continually assign delivery tasks and collision-free paths to robots 
 in an online manner. Traditional task assignment algorithms ignore collisions among agents, 
 which can generate task assignments that eventually lead to costly collision-free paths or even no collision-free paths.
-We develop various of combined task and path planning algorithms with different properties 
-(e.g., optimal, complete, capable of handling time-window constraints, etc.) that suit for different scenarios.
+We develop a variety of combined task and path planning algorithms with different properties
+(e.g., optimal, bounded-suboptimal, complete, or capable of handling time-window constraints) that suit different scenarios.
 
-{% include project-pubs.html keys="MaAAMAS17,LiuAAMAS19,ZhongICRA22,XuIROS22,HuangICAPS23,Haghani21" %}
+{% include project-pubs.html keys="TangSoCS24,HuangICAPS23,XuIROS22,ZhongICRA22,Haghani21,LiuAAMAS19,MaAAMAS17" %}
 
 
 ## Scalability and Solution Quality
@@ -53,16 +55,16 @@ Typically, after an agent reaches its goal location, it does not stop and wait t
 which requires us to call MAPF solvers periodically to plan and replan in an online manner.
 This is a challenge but also an important property that we can make use of when we develop MAPF algorithms.
 
-Highlights:
-The RHCR algorithm proposed in [1] can produce high-quality solutions for **1,000 agents** (= **38.9% of the empty cells** on the map) for simulated warehouse instances. 
-The videos shown at the top of the page 
-show the performance of 800 agents on the same map with traditional single-agent solver and RHCR, and 
-the figure on the left summarizes the throughput results with different numbers of agents.
+<div class="research-highlight" markdown="1">
+**Highlights.** Our [RHCR](/publications/LiAAAI21lifelong) algorithm produces high-quality solutions for **1,000 agents** (= **38.9% of the empty cells** on the map) in simulated warehouses.
+The videos at the top of the page compare a traditional single-agent solver with RHCR for 800 agents on the same map,
+and the figure on the left summarizes their throughput for different numbers of agents.
 
-We recently developed a complex planner, summarized in [2], that won a competition sponsored by Amazon Robotics. 
-This planner can coordinate up to **10,000 agents with planning times under a second**. 
+Our planner for the [2023 League of Robot Runners](/publications/JiangSoCS24), a competition sponsored by Amazon Robotics, **won first place**
+and coordinates up to **10,000 agents with planning times under a second**.
 The two videos below show two challenging instances from the competition.
-A follow-up work [3] further improved the planner through imitation learning. 
+Our follow-up work [SILLM](https://diligentpanda.github.io/SILLM/) further improves on it through imitation learning.
+</div>
 
 <div class="research-figure-row is-tiles" style="--cols:2">
   <figure>
@@ -75,7 +77,7 @@ A follow-up work [3] further improved the planner through imitation learning.
   </figure>
 </div>
 
-{% include project-pubs.html keys="LiAAAI21lifelong,JiangSoCS24,JiangICRA25,ChenAAAI24" %}
+{% include project-pubs.html keys="Jiang2026MDPIBT,JiangICRA25,JiangSoCS24,ChenAAAI24,LiAAAI21lifelong" ongoing=true %}
 
 
 ## Combined Planning and Execution
@@ -85,19 +87,21 @@ MAPF algorithms can find high-quality collision-free paths for automated warehou
 under simplified assumptions about the robot dynamics. 
 However, these simplifying assumptions pose challenging implementational issues 
 since the robots cannot follow the paths precisely. 
-Therefore, some recent  research  has  focused  on  more  complicated MAPF models to close the gap.
-But, robot dynamics are complex and almost impossible to be modeled perfectly.
-We therefore study how  to combine (task and path) planning with execution control from three perspectives,
+Therefore, some recent research has focused on more complicated MAPF models to close the gap.
+However, robot dynamics are complex and almost impossible to model perfectly.
+We therefore study how to combine (task and path) planning with execution control from three perspectives,
 namely what planning model works best in terms of maximizing final throughput and minimizing planning time,
 how we overlap planning and execution to avoid robot idle time during replanning, 
-and how we design effective execution policies that is robust to unmodeled robot dynamics and uncertainty.
+and how we design effective execution policies that are robust to unmodeled robot dynamics and uncertainty.
 
-{% include project-pubs.html keys="VaramballySoCS22,JiangAAAI25,SuAAAI24,YanAAAI25" %}
+See our [Multi-Robot Plan Execution](/execution/) page for more details.
 
-See more details [here](/execution).
+{% include project-pubs.html keys="Yan2026WinkTPG,Yan2026SMART,YanICAPS26,SuAAAI26,JiangAAAI25,YanAAAI25,FengICAPS24,SuAAAI24,VaramballySoCS22" ongoing=true %}
 
 ## Environment Optimization for Multi-Robot Coordination
-The environment that the robots navigate in significantly influence their coordination efficiency and effectiveness. 
-We study how to design good warehouse layouts to improve the coordination efficiency. 
-We also study how to optimize virtual environments, such as guidance graphs, for the robots to enhance their performance.  
-More details can be found [here](/envopt).
+The environment that the robots navigate in significantly influences their coordination efficiency and effectiveness.
+We study how to design good warehouse layouts to improve coordination efficiency,
+and how to optimize virtual environments, such as guidance graphs, to further enhance the robots' performance.
+See our [Environment Optimization for Multi-Agent Systems](/envopt/) page for more details.
+
+{% include project-pubs.html keys="Luo2026SRA,Zhang2026MGGO,ZhangMRS25,ZangAAAI25,ZhangIJCAI24,ZhangNeurIPS23,ZhangIJCAI23" ongoing=true %}

@@ -4,14 +4,16 @@ title: "Research Areas"
 permalink: /research/
 share-description: "Our research focuses on developing fundamental algorithms that enable large teams of autonomous agents to accomplish collaborative tasks intelligently in dynamic environments."
 
-# Each entry renders as one card. `video` (optional .mp4) is shown instead of
-# `image` when present. Dates for links to our own pages come from each page's
-# `updated:` front matter; external links can set `updated:` here.
+# Each entry renders as one card. `url` is the area's overview page; the card's
+# title and media link there, and its `updated:` date is shown on the card.
+# `video` (optional .mp4) is shown instead of `image` when present. `links`
+# (optional) lists extra links; external ones can set `updated:` here.
 # `thumb` is a small still image used for the
 # home-page tiles (falls back to `image`). `pub_tags` is a comma-separated list of
 # publication tags (from _data/pubs) whose papers are listed under the card.
 areas:
   - id: mapf
+    url: /mapf/
     short: MAPF
     title: "Multi-Agent Path Finding (MAPF)"
     image: /files/jiaoyangli/images/mapf-demo.gif
@@ -22,14 +24,10 @@ areas:
       We aim to develop principled algorithms to solve challenging MAPF instances
       via a variety of AI and optimization technologies, such as
       constraint reasoning, heuristic search, stochastic local search, and machine learning.
-    links:
-      - label: Research overview on MAPF algorithms
-        url: /mapf
-      - label: Research overview on generalizing MAPF for various multi-robot systems
-        url: /mamp
     pub_tags: mapf
 
   - id: warehouse
+    url: /warehouse/
     short: Warehouses
     title: "Coordination of Large Robot Teams in Automated Warehouses"
     image: /assets/img/research/warehouse-10kagents.jpg
@@ -39,12 +37,25 @@ areas:
     description: >-
       We aim to combine task planning, path planning, and execution
       to coordinate thousands of mobile robots to fulfill delivery tasks in automated warehouses.
-    links:
-      - label: Research overview
-        url: /warehouse
     pub_tags: warehouse
 
+  - id: hetero
+    url: /mamp/
+    short: Heterogeneous Teams
+    title: "Planning for Heterogeneous Robot Teams in Complex Tasks"
+    image: /assets/img/research/gco-slalom.jpg
+    video: /files/yoraishaoul/gco-slalom.mp4
+    thumb: /assets/img/research/gco-slalom.jpg
+    alt: Robots pushing objects through a cluttered warehouse
+    description: >-
+      Real robot teams mix robots with different shapes, dynamics, and capabilities,
+      and their tasks go beyond moving to goal locations.
+      We aim to extend MAPF to heterogeneous robot teams that coordinate their motions
+      to accomplish complex tasks together, such as collaborative manipulation in clutter.
+    pub_tags: mamp
+
   - id: arm
+    url: /arm/
     short: Multi-Arm
     title: "Multi-Robotic-Arm Cooperative Manipulation"
     image: /files/jiaoyangli/images/bar.gif
@@ -55,15 +66,10 @@ areas:
       We aim to develop combined task planning, motion planning, and execution frameworks
       to jointly plan safe, low-cost plans
       for a team of robotic arms to perform cooperative manipulation and assembly.
-    links:
-      - label: Dual-arm lego assembly
-        url: https://intelligent-control-lab.github.io/APEX-MR/
-        updated: January 2025
-      - label: Research overview
-        url: /arm
     pub_tags: arm
 
   - id: envopt
+    url: /envopt/
     short: Environment Optimization
     title: "Environment Optimization for Fostering Agent Collaboration"
     image: /files/jiaoyangli/images/envopt-overview.gif
@@ -73,12 +79,10 @@ areas:
     description: >-
       While traditional research in multi-agent systems focuses on improving agents' algorithms under fixed environmental settings,
       our team takes a complementary perspective: We aim to optimize the environment itself to enhance multi-agent performance.
-    links:
-      - label: Research overview
-        url: /envopt
     pub_tags: envopt-physical,envopt-virtual
 
   - id: execution
+    url: /execution/
     short: Execution
     title: "From Plan to Reality: Robust Execution for Multi-Robot Systems"
     image: /files/jiaoyangli/images/sync-vs-async.gif
@@ -90,12 +94,10 @@ areas:
       they often overlook critical real-world factors, such as robot dynamics, timing constraints, and execution uncertainty.
       We aim to bridge this gap by developing a robust and safe multi-robot planning and execution framework
       that can reliably execute MAPF-generated plans, even when those plans are imperfect or subject to real-world disturbances.
-    links:
-      - label: Research overview
-        url: /execution
     pub_tags: execution
 
   - id: traffic
+    url: /traffic/
     short: Traffic Management
     title: "Intelligent Traffic Management"
     image: /files/jiaoyangli/images/PSL-crosswalk-loop.gif
@@ -105,9 +107,6 @@ areas:
     description: >-
       We aim to develop intelligent planning systems to coordinate
       trains, airplanes, autonomous vehicle, etc. on complex road networks under uncertainty.
-    links:
-      - label: Research overview
-        url: /traffic
     pub_tags: traffic
 ---
 
@@ -140,18 +139,20 @@ areas:
   <div class="research-areas">
     {% for area in page.areas %}
     <section class="research-area" id="{{ area.id }}">
-      <div class="research-area-media">
+      {% assign area_page = site.pages | where: "url", area.url | first %}
+      <a class="research-area-media" href="{{ area.url }}" tabindex="-1" aria-hidden="true">
         {% if area.video %}
           <video data-src="{{ area.video }}" poster="{{ area.thumb }}" muted loop playsinline preload="none"
                  aria-label="{{ area.alt }}"></video>
         {% else %}
           <img src="{{ area.image }}" alt="{{ area.alt }}" loading="lazy" />
         {% endif %}
-      </div>
+      </a>
       <div class="research-area-content">
-        <p class="research-area-index">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</p>
-        <h2>{{ area.title }}</h2>
+        <p class="research-area-index">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% if area_page.updated %}<span class="research-area-updated">Updated {{ area_page.updated }}</span>{% endif %}</p>
+        <h2><a href="{{ area.url }}">{{ area.title }}</a></h2>
         <p>{{ area.description }}</p>
+        {% if area.links %}
         <ul class="research-links">
           {% for link in area.links %}
           <li>
@@ -163,6 +164,7 @@ areas:
           </li>
           {% endfor %}
         </ul>
+        {% endif %}
         {% include research-pubs.html tags=area.pub_tags %}
       </div>
     </section>

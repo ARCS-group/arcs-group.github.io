@@ -34,7 +34,7 @@ and building realistic testbeds that show how MAPF plans perform once executed.
 Our planners integrate MAPF algorithms with single-agent motion planners and collision checkers
 to produce plans that respect robot dynamics, such as kinodynamic constraints and differential-drive motion.
 We also study which MAPF model works best when plans are executed on warehouse robots.
-See our [Planning for Complex Robot Teams](/mamp/) page for more details.
+See our [Planning for Heterogeneous Robot Teams](/mamp/) page for more details.
 
 {% include project-pubs.html keys="VeerapaneniICRA26,ShaoulICLR25,WangAAAI25,YanAAAI25,YanRAL24,ShaoulICAPS24,ShaoulSoCS24,LiAAAI23,VaramballySoCS22,ChenAAAI21s2m2" ongoing=true %}
 

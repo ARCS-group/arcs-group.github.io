@@ -86,8 +86,8 @@
   authors: [Vaibhav Sanjay, Yorai Shaoul, Jiaoyang Li]
   venue: IROS
   year: 2026
-  thumbnail: /files/vaibhavsanjay/mrrd/mrrd_blender_small.gif
-  tags: [mapf]
+  thumbnail: /files/vaibhavsanjay/mrrd/mrrd_blender_small.mp4
+  tags: [mapf, mamp]
   links:
     arXiv: https://arxiv.org/abs/2607.09911
     Code: https://github.com/VaibhavSanjay/mrrd
@@ -192,7 +192,8 @@
   venue: ICAPS
   pages: 95-103
   year: 2026
-  thumbnail: /files/srikargouru/mwrp.gif  # Save to /files/[your-folder]/
+  thumbnail: /files/srikargouru/mwrp.mp4
+  tags: [mamp]
   award: null
   doi: 10.1609/icaps.v36i1.42818        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   links:   # You can add additional links not listed below

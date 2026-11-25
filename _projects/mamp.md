@@ -1,11 +1,11 @@
 ---
 layout: research-area
-title: "Planning for Complex Robot Teams"
+title: "Planning for Heterogeneous Robot Teams in Complex Tasks"
 permalink: /mamp/
 updated: November 2026
 section-dates: true
 pub-numbers: false
-share-description: "We aim to close the gap between the abstract agent models used by MAPF and the various complex robot models needed in the real world."
+share-description: "We aim to extend MAPF to heterogeneous robot teams, with different shapes, dynamics, and capabilities, that coordinate to accomplish complex tasks."
 ---
 
 
@@ -14,13 +14,15 @@ share-description: "We aim to close the gap between the abstract agent models us
         <img src="/files/jiaoyangli/images/mixed-robot-team.png" style="width:150pt;"  alt="A team of robots with different shapes and capabilities"/>
     </figure>
     <p>
-        Agents in MAPF are unrealistic and homogeneous, 
-        in the sense that each agent occupies exactly one vertex at any timestep and 
-        traverses exactly one edge or waits at its current vertex from one timestep to the next one. 
-        In the real world, however, robots might be of different shapes, 
-        have different kinematic constraints, and have different capabilities. 
-        We therefore aim to close the gap 
-        between the abstract agent models used by MAPF and the various complex robot models needed in the real world.
+        Agents in MAPF are unrealistic and homogeneous,
+        in the sense that each agent occupies exactly one vertex at any timestep and
+        traverses exactly one edge or waits at its current vertex from one timestep to the next one,
+        and its only task is to reach a goal location.
+        In the real world, however, robot teams are often heterogeneous:
+        robots might be of different shapes, have different kinematic constraints, and have different capabilities,
+        and they must work together on complex tasks, such as manipulating and transporting objects or assembling structures.
+        We therefore aim to close the gap
+        between the abstract agent models used by MAPF and the heterogeneous robot teams and complex tasks found in the real world.
     </p>
 </div>
 
@@ -68,6 +70,20 @@ We have developed MAPF-based MAMP planners that rely on the following types of s
 
 ---------------------
 
+## Multi-Robot Planning in Human-Shared Environments
+<video data-src="/files/vaibhavsanjay/mrrd/mrrd_blender_small.mp4" muted loop playsinline aria-label="A team of robots navigating through a dense crowd of people" style="float:right;width:250pt;padding-left:10px;"></video>
+Robots increasingly share their workspace with people, who move on their own and cannot be coordinated by the planner.
+Planning for robot teams in such environments requires a delicate balance between robust coordination among the robots
+and socially aware, predictable behavior around humans.
+Building on our diffusion-based multi-robot motion planner, our [MRRD](https://vaibhavsanjay.github.io/MRRD-Website/) framework
+generates human-like paths with diffusion models in a rolling-horizon fashion and resolves inter-robot collisions with conflict-based search,
+enabling real-time, long-horizon navigation through dense crowds.
+MRRD scales to **15 robots in real time** and significantly outperforms existing baselines in both safety and mission success rates.
+
+{% include project-pubs.html keys="sanjay2026MRRD" ongoing=true %}
+
+---------------------
+
 ## Multi-Robot Manipulation in Cluttered Spaces
 <div class="research-figure-row">
   <figure>
@@ -105,6 +121,20 @@ from fast multi-arm motion planning to asynchronous planning and execution for c
 See our [Multi-Arm Assembly and Coordination](/arm/) page for details.
 
 {% include project-pubs.html tags="arm" ongoing=true %}
+
+---------------------
+
+## Multi-Robot Search, Coverage, and Inspection
+<video data-src="/files/srikargouru/mwrp.mp4" muted loop playsinline aria-label="Several watchmen planning routes that together see every cell of a grid map" style="float:right;width:250pt;padding-left:10px;"></video>
+Many team tasks are not about reaching goal locations but about covering an environment,
+such as searching a disaster site for survivors or inspecting a facility.
+For example, the Multiple Watchman Route Problem asks for routes for a team of watchmen
+so that every location on the map is seen by at least one of them.
+Our optimal planner [MWRP-CP3](https://mwrp-cp3.github.io/) prunes map areas that are guaranteed to be seen en route to other areas
+and improves existing heuristics, reducing the search space by more than 95% and running more than 200 times faster than prior optimal algorithms;
+our bounded-suboptimal and anytime variants solve maps three times larger.
+
+{% include project-pubs.html keys="GouruICAPS26" ongoing=true %}
 
 ---------------------
 

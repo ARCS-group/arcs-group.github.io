@@ -6,7 +6,7 @@ layout: default
   Front matter: `title` (tab title), optional `heading` (page heading, defaults
   to title), `updated` (e.g. "November 2026"; also shown on the Research page). Pages listed in `order` get previous/next links at the bottom.
 {% endcomment %}
-{% assign order = "/mapf/,/mamp/,/warehouse/,/arm/,/envopt/,/execution/,/traffic/" | split: "," %}
+{% assign order = "/mapf/,/warehouse/,/mamp/,/arm/,/envopt/,/execution/,/traffic/" | split: "," %}
 {% assign idx = -1 %}
 {% for u in order %}{% if u == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
 

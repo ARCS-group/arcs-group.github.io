@@ -1,0 +1,18 @@
+{% comment %}
+  Lists publications whose tags match any tag in include.tags (comma-separated).
+  Usage: {% include research-pubs.html tags="envopt-physical,envopt-virtual" %}
+{% endcomment %}
+{% assign rp_tags = include.tags | split: "," %}
+{% capture rp_items %}{% for pub in site.data.pubs %}{% assign rp_match = false %}{% for t in rp_tags %}{% if pub.tags contains t %}{% assign rp_match = true %}{% endif %}{% endfor %}{% if rp_match %}{% include pub-list.html %}<!--rp-->{% endif %}{% endfor %}{% endcapture %}
+{% assign rp_count = rp_items | split: "<!--rp-->" | size %}
+{% if rp_count > 0 %}
+<details class="research-publications">
+  <summary>
+    <span class="research-publications-label">Relevant publications</span>
+    <span class="research-publications-count">{{ rp_count }}</span>
+  </summary>
+  <ul>
+    {{ rp_items }}
+  </ul>
+</details>
+{% endif %}

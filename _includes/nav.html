@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-xl navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
+<nav class="navbar navbar-expand-md navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
 
   {%- if site.title-img -%}
     <a class="navbar-brand navbar-brand-logo" href="{{ '/' | absolute_url }}"><img alt="{{ site.title }} Logo" src="{{ site.title-img | relative_url}}"/></a>
@@ -25,8 +25,12 @@
             </div>
           </li>
         {% else %}
+          {%- assign nav_path = "/" | append: link[1] | append: "/" -%}
+          {%- assign nav_active = false -%}
+          {%- if page.url == nav_path or page.url contains nav_path -%}{%- assign nav_active = true -%}{%- endif -%}
+          {%- if link[1] == "research" and page.path contains "_projects/" -%}{%- assign nav_active = true -%}{%- endif -%}
           <li class="nav-item">
-            <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
+            <a class="nav-link{% if nav_active %} active{% endif %}" href="{{ link[1] | relative_url }}"{% if nav_active %} aria-current="page"{% endif %}>{{ link[0] }}</a>
           </li>
         {%- endif -%}
       {%- endfor -%}

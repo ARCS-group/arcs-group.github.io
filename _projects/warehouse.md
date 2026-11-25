@@ -2,6 +2,7 @@
 layout: default
 title: "Coordination of Large Robot Teams in Automated Warehouses"
 permalink: /warehouse/
+share-description: "We aim to combine task planning, path planning, and execution to coordinate thousands of mobile robots to fulfill delivery tasks in automated warehouses."
 ---
 
 <h1>Coordination of Large Robot Teams in Automated Warehouses</h1>

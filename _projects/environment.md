@@ -2,6 +2,7 @@
 layout: default
 title: "Environment Optimization for Multi-Agent Systems"
 permalink: /envopt/
+share-description: "Rather than only improving agents' algorithms under fixed environmental settings, we optimize the environment itself to enhance multi-agent performance."
 ---
 
 # Environment Optimization for Fostering Agent Collaboration

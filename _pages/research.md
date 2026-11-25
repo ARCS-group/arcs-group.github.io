@@ -2,6 +2,7 @@
 layout: default
 title: "Research Areas"
 permalink: /research/
+share-description: "Our research focuses on developing fundamental algorithms that enable large teams of autonomous agents to accomplish collaborative tasks intelligently in dynamic environments."
 
 # Each entry renders as one card. `video` (optional .mp4) is shown instead of
 # `image` when present. `thumb` is a small still image used for the

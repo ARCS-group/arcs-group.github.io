@@ -2,6 +2,7 @@
 layout: default
 title: "Intelligent Traffic Management"
 permalink: /traffic/
+share-description: "We aim to develop intelligent planning systems to coordinate trains, airplanes, autonomous vehicles, etc. on complex road networks under uncertainty."
 ---
 
 <h1>Intelligent Traffic Management</h1>

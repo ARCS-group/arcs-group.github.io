@@ -2,6 +2,7 @@
 layout: default
 title: "Multi-Robot Plan Execution"
 permalink: /execution/
+share-description: "We aim to bridge the gap between MAPF plans and real robots by developing a robust and safe multi-robot planning and execution framework."
 ---
 
 # From Plan to Reality: Robust Execution for Multi-Robot Systems

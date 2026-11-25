@@ -2,6 +2,7 @@
 layout: default
 title: "Foundations of Multi-Agent Path Finding"
 permalink: /mapf/
+share-description: "We aim to develop principled algorithms to solve challenging MAPF instances via a variety of AI and optimization technologies, such as constraint reasoning, heuristic search, stochastic local search, and machine learning."
 ---
 <h1>Foundations of Multi-Agent Path Finding</h1>
 

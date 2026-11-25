@@ -2,6 +2,7 @@
 layout: default
 title: "Multi-Arm Assembly and Coordination"
 permalink: /arm/
+share-description: "We aim to develop combined task planning, motion planning, and execution frameworks to jointly plan safe, low-cost plans for a team of robotic arms to perform cooperative manipulation and assembly."
 ---
 <h1> Multi-Arm Assembly and Coordination </h1>
 

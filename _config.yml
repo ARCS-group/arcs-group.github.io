@@ -35,8 +35,8 @@ author: ARCS Lab @ CMU Robotics Institute
 ###############################################
 
 navbar-links:
-  Members: "members"
   Research Areas: "research"
+  Members: "members"
   Publications: "publications"
 
 ################
@@ -52,7 +52,7 @@ navbar-links:
 
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
-title-img: "/assets/img/arcs-transparent.png"
+title-img: "/assets/img/arcs-logo.png"  # small copy of arcs-transparent.png
 
 
 #####################################

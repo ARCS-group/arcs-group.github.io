@@ -2,7 +2,8 @@
 layout: research-area
 title: "Intelligent Traffic Management"
 permalink: /traffic/
-updated: September 2022
+updated: November 2026
+pub-numbers: false
 share-description: "We aim to develop intelligent planning systems to coordinate trains, airplanes, autonomous vehicles, etc. on complex road networks under uncertainty."
 ---
 
@@ -22,21 +23,24 @@ share-description: "We aim to develop intelligent planning systems to coordinate
   </figure>
 </div>
 
-MAPF can be used for traffic management for autonomous vehicle, trains, or airplanes. 
-This can reduce traffic congestion, energy consumption, and air pollution. 
-The main challenges of applying MAPF to traffic management systems are two-fold. 
-First, the systems are neither perfect nor deterministic. 
+MAPF can be used for traffic management for autonomous vehicles, trains, and airplanes,
+which can reduce traffic congestion, energy consumption, and air pollution.
+The main challenges of applying MAPF to traffic management systems are twofold.
+First, the systems are neither perfect nor deterministic.
 For example, the environment might cause unexpected disturbances, 
 the communication network might not be stable, 
 the agents might have incomplete knowledge of the environment, 
 and the agents might not be able to execute their deterministic MAPF plans perfectly. 
 We need to take such uncertainties into account during path planning and generate robust plans. 
 Second, the system needs to operate thousands of (or even more) agents in real-time, 
-so extremely efficient MAPF algorithms are required.          
+so extremely efficient MAPF algorithms are required.
 
-Highlights:
-The MAPF-based software we developed for the NeurIPS'20 Flatland Challenge in [1] can plan collision-free paths for **more than 3000 agents** within a few minutes and
-deliver deadlock-free actions **in real-time** during execution that are robust to unexpected delays. It outperformed all other solutions, including all reinforcement learning solutions, to **win the overall first place** in both rounds. A comparison of our solution with top reinforcement learning solutions can be found in [2].
+<div class="research-highlight" markdown="1">
+**Highlights.** Our [MAPF-based software](/publications/LiICAPS21) for the NeurIPS 2020 Flatland Challenge plans collision-free paths for **more than 3,000 trains** within a few minutes and
+delivers deadlock-free actions **in real time** during execution that are robust to unexpected delays.
+It outperformed all other solutions, including all reinforcement learning solutions, to **win first place overall** in both rounds.
+The [competition report](/publications/Laurent21) compares our solution with the top reinforcement learning solutions.
+</div>
 
 
 <iframe style="display: block; max-width: 500px;"
@@ -45,4 +49,4 @@ deliver deadlock-free actions **in real-time** during execution that are robust 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
 </iframe>
 
-{% include project-pubs.html keys="LiICAPS21,Laurent21,LiAIAA19,LiAAAI23" %}
+{% include project-pubs.html keys="YanRAL24,LiAAAI23,ChenSoCS22,LiICAPS21,Laurent21,LiAIAA19" %}

@@ -96,19 +96,20 @@ This new direction raises several core research challenges:
     (c) further enhances interpretability by introducing structured local patterns, while maintaining comparable performance.
 </p>
 
-<div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center">
-    <video data-src="/files/jiaoyangli/images/human-designed-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
-        <figcaption>(a) Traditional warehouse layout</figcaption>
-</div>
-<div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center"> 
-    <video data-src="/files/jiaoyangli/images/dsage-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
+<div class="research-figure-row is-tiles">
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/human-designed-map-web.mp4" muted loop playsinline controls aria-label="300 robots in a traditional warehouse layout"></video></div>
+    <figcaption>(a) Traditional warehouse layout</figcaption>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/dsage-map-web.mp4" muted loop playsinline controls aria-label="300 robots in an optimized warehouse layout"></video></div>
     <figcaption>(b) Optimized layout</figcaption>
-</div>
-<div id="wrapper" style="float: left; width: 33%; padding: 10px; text-align: center">
-    <video data-src="/files/jiaoyangli/images/NCA-map-web.mp4" muted loop playsinline height="150pt"   controls></video>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/NCA-map-web.mp4" muted loop playsinline controls aria-label="300 robots in an optimized layout with patterns"></video></div>
     <figcaption>(c) Optimized layout with patterns</figcaption>
+  </figure>
 </div>
-<div style="clear:both;"></div>
 
 {% include project-pubs.html tags="envopt-physical" %}
 

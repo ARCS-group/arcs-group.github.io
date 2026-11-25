@@ -7,12 +7,20 @@ share-description: "We aim to develop combined task planning, motion planning, a
 ---
 
 
-<p style="text-align:center;">
-    <video data-src="/files/jiaoyangli/images/lego-2x.mp4" muted loop playsinline aria-label="Lego" width="200pt"></video>
-    <video data-src="/files/jiaoyangli/images/carhouse-2x.mp4" muted loop playsinline aria-label="Cardhouse" width="200pt"></video>
-    <video data-src="/files/jiaoyangli/images/bar.mp4" muted loop playsinline aria-label="Bar" width="200pt"></video>
-    <video data-src="/files/jiaoyangli/images/vault-2x.mp4" muted loop playsinline aria-label="Vault" width="200pt"></video>
-</p>
+<div class="research-figure-row is-tiles" style="--cols:4">
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/lego-2x.mp4" muted loop playsinline aria-label="Two robot arms assembling LEGO"></video></div>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/carhouse-2x.mp4" muted loop playsinline aria-label="Robot arms building a card house"></video></div>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/bar.mp4" muted loop playsinline aria-label="Robot arms assembling a bar structure"></video></div>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/vault-2x.mp4" muted loop playsinline aria-label="Robot arms assembling a vault"></video></div>
+  </figure>
+</div>
 
 Multi-robot assembly systems are becoming increasingly appealing in manufacturing 
 due to their ability to automatically, flexibly, and quickly construct desired structural designs. 

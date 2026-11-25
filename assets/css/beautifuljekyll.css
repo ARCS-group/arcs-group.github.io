@@ -2391,6 +2391,52 @@ pre {
 .research-figure figcaption {
   margin-top: 0.5rem;
 }
+.research-figure-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 0.5rem 0 1.25rem 0;
+}
+.research-figure-row figure {
+  margin: 0;
+  text-align: center;
+}
+.research-figure-row video,
+.research-figure-row img {
+  display: block;
+  width: 100%;
+}
+.research-figure-row figcaption {
+  margin-top: 0.4rem;
+}
+.research-figure-row.is-tiles {
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+}
+.research-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 0.5rem;
+  border-radius: 10px;
+  background: #f5f6f8;
+  overflow: hidden;
+}
+.research-figure-row .research-tile img,
+.research-figure-row .research-tile video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+@media (max-width: 767px) {
+  .research-figure-row.is-tiles {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .research-figure-row.is-tiles[style*="--cols:4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
 .research-highlight {
   display: flow-root;
   margin: 1rem 0 1.25rem 0;

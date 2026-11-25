@@ -7,19 +7,20 @@ share-description: "We aim to develop intelligent planning systems to coordinate
 ---
 
 
-<div id="wrapper" style="float: left; width: 25%; padding: 10px; text-align: center"> 
-    <video data-src="/files/jiaoyangli/images/PSL-crosswalk-loop.mp4" muted loop playsinline aria-label="aim" style="max-height:150pt;"></video>
+<div class="research-figure-row is-tiles">
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/PSL-crosswalk-loop.mp4" muted loop playsinline aria-label="Autonomous vehicles crossing an intersection"></video></div>
     <figcaption>Autonomous Intersection Management</figcaption>
-</div>
-<div id="wrapper" style="float: left; width: 34.8%; padding: 10px; text-align: center"> 
-    <video data-src="/files/jiaoyangli/images/flatland.mp4" muted loop playsinline aria-label="flatland" style="max-height:150pt;"></video>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/flatland.mp4" muted loop playsinline aria-label="Trains moving on a rail network"></video></div>
     <figcaption>Rail planning and replanning</figcaption>
-</div>
-<div id="wrapper" style="float: left; width: 40.2%; padding: 10px; text-align: center">
-    <video data-src="/files/jiaoyangli/images/airport-2x.mp4" muted loop playsinline aria-label="airport" style="max-height:150pt;"></video>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/airport-2x.mp4" muted loop playsinline aria-label="Airplanes taxiing on an airport surface"></video></div>
     <figcaption>Airport surface coordination</figcaption>
+  </figure>
 </div>
-<div style="clear:both;"></div>
 
 MAPF can be used for traffic management for autonomous vehicle, trains, or airplanes. 
 This can reduce traffic congestion, energy consumption, and air pollution. 

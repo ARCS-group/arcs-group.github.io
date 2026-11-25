@@ -7,17 +7,16 @@ share-description: "We aim to combine task planning, path planning, and executio
 ---
 
 
-<div style="display: flex; flex-wrap: wrap; text-align: center">
-    <div style="min-width:300px;flex: 1;margin: 5px;">
-        <video data-src="/files/jiaoyangli/images/Single+_800agents-8x-web.mp4" muted loop playsinline width="300px"   controls></video>
-        <figcaption>Traditional single-agent solver for automated warehouses</figcaption>
-    </div>
-    <div style="min-width:300px;flex: 1;margin: 5px;">
-        <video data-src="/files/jiaoyangli/images/PBS_w=10_800agents-8x-web.mp4" muted loop playsinline width="300px"   controls></video>
-        <figcaption>Our MAPF solver for automated warehouses</figcaption>
-    </div>
+<div class="research-figure-row is-tiles" style="--cols:2">
+  <figure>
+    <div class="research-tile" style="aspect-ratio: 16 / 9"><video data-src="/files/jiaoyangli/images/Single+_800agents-8x-web.mp4" muted loop playsinline controls aria-label="800 robots coordinated by a traditional single-agent solver"></video></div>
+    <figcaption>Traditional single-agent solver for automated warehouses</figcaption>
+  </figure>
+  <figure>
+    <div class="research-tile" style="aspect-ratio: 16 / 9"><video data-src="/files/jiaoyangli/images/PBS_w=10_800agents-8x-web.mp4" muted loop playsinline controls aria-label="800 robots coordinated by our MAPF solver"></video></div>
+    <figcaption>Our MAPF solver for automated warehouses</figcaption>
+  </figure>
 </div>
-<div style="clear:both;"></div>
 
 Today, in automated warehouses, 
 mobile robots already autonomously move inventory pods or flat packages from one location to another. 
@@ -65,17 +64,16 @@ This planner can coordinate up to **10,000 agents with planning times under a se
 The two videos below show two challenging instances from the competition.
 A follow-up work [3] further improved the planner through imitation learning. 
 
-<div style="display: flex; flex-wrap: wrap; text-align: center">
-    <div style="min-height:200px;flex: 1;margin: 5px;">
-        <video data-src="/files/jiaoyangli/images/random-800agents-web.mp4" muted loop playsinline height="200px"   controls></video>
-        <figcaption>800 agents on a 32x32 map with 819 empty cells</figcaption>
-    </div>
-    <div style="min-height:200px;flex: 1;margin: 5px;">
-        <video data-src="/files/jiaoyangli/images/warehouse-10kagents-web.mp4" muted loop playsinline height="200px"   controls></video>
-        <figcaption>10,000 agents on a 180x320 warehouse map</figcaption>
-    </div>
+<div class="research-figure-row is-tiles" style="--cols:2">
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/random-800agents-web.mp4" muted loop playsinline controls aria-label="800 agents on a 32x32 map"></video></div>
+    <figcaption>800 agents on a 32x32 map with 819 empty cells</figcaption>
+  </figure>
+  <figure>
+    <div class="research-tile"><video data-src="/files/jiaoyangli/images/warehouse-10kagents-web.mp4" muted loop playsinline controls aria-label="10,000 agents on a warehouse map"></video></div>
+    <figcaption>10,000 agents on a 180x320 warehouse map</figcaption>
+  </figure>
 </div>
-<div style="clear:both;"></div>
 
 {% include project-pubs.html keys="LiAAAI21lifelong,JiangSoCS24,JiangICRA25,ChenAAAI24" %}
 

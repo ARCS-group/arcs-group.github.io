@@ -57,23 +57,19 @@ preceding robots have already visited it. This approach ensures robustness to im
 models and accommodates various unexpected events, such as deviations in robot speeds due to
 actuator errors and breakdowns.
 
-<div style="display: flex; flex-wrap: wrap; text-align: center">
-    <div style="min-width:180px;flex: 1;margin: 5px;">
-        <img src="/files/jiaoyangli/images/stn-intersection-map.png" height="180px" alt="arena"/>
-        <figcaption>(a) MAPF plan where two robots cross an intersection.</figcaption>
-    </div>
-    <div style="min-width:180px;flex: 1;margin: 5px;">
-        <img src="/files/jiaoyangli/images/stn-corridor-map.png" height="180px" alt="3D maze"/>
-        <figcaption>(b) MAPF plan where two robots cross a corridor.</figcaption>
-    </div>
-    <div style="min-width:500px;flex: 1;margin: 5px;">
-        <img src="/files/jiaoyangli/images/stn.png" height="180px" alt="arm" />
-        <figcaption>
-            (c) Corresponding TPGs. In (a), robot 1 visits cell C before robot 2, 
-            so we add to the TPG a type-2 edge from vertex C of robot 1 to that of robot 2. 
-            The TPG for (b) is constructed similarly.
-        </figcaption>
-    </div>
+<div class="research-figure-row is-tiles" style="grid-template-columns: 1fr 1fr 2fr">
+  <figure>
+    <div class="research-tile"><img src="/files/jiaoyangli/images/stn-intersection-map.png" loading="lazy" alt="MAPF plan where two robots cross an intersection"/></div>
+    <figcaption>(a) MAPF plan where two robots cross an intersection.</figcaption>
+  </figure>
+  <figure>
+    <div class="research-tile"><img src="/files/jiaoyangli/images/stn-corridor-map.png" loading="lazy" alt="MAPF plan where two robots cross a corridor"/></div>
+    <figcaption>(b) MAPF plan where two robots cross a corridor.</figcaption>
+  </figure>
+  <figure>
+    <div class="research-tile" style="aspect-ratio: 8 / 3"><img src="/files/jiaoyangli/images/stn.png" loading="lazy" alt="Temporal plan graphs for plans (a) and (b)"/></div>
+    <figcaption>(c) Corresponding TPGs. In (a), robot 1 visits cell C before robot 2, so we add to the TPG a type-2 edge from vertex C of robot 1 to that of robot 2. The TPG for (b) is constructed similarly.</figcaption>
+  </figure>
 </div>
 <div style="clear:both;"></div>
 

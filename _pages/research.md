@@ -3,13 +3,17 @@ layout: default
 title: "Research Areas"
 permalink: /research/
 
-# Each entry renders as one card. `pub_tags` is a comma-separated list of
+# Each entry renders as one card. `video` (optional .mp4) is shown instead of
+# `image` when present. `thumb` is a small still image used for the
+# home-page tiles (falls back to `image`). `pub_tags` is a comma-separated list of
 # publication tags (from _data/pubs) whose papers are listed under the card.
 areas:
   - id: mapf
     short: MAPF
     title: "Multi-Agent Path Finding (MAPF)"
     image: /files/jiaoyangli/images/mapf-demo.gif
+    video: /files/jiaoyangli/images/mapf-demo.mp4
+    thumb: /assets/img/research/mapf-demo.jpg
     alt: MAPF demo
     description: >-
       We aim to develop principled algorithms to solve challenging MAPF instances
@@ -27,8 +31,10 @@ areas:
   - id: warehouse
     short: Warehouses
     title: "Coordination of Large Robot Teams in Automated Warehouses"
-    image: /files/jiaoyangli/images/warehouse-5x.gif
-    alt: Automated warehouse robots
+    image: /assets/img/research/warehouse-10kagents.jpg
+    video: /files/jiaoyangli/images/warehouse-10kagents-web.mp4
+    thumb: /assets/img/research/warehouse-10kagents.jpg
+    alt: Thousands of robots moving in an automated warehouse
     description: >-
       We aim to combine task planning, path planning, and execution
       to coordinate thousands of mobile robots to fulfill delivery tasks in automated warehouses.
@@ -42,6 +48,8 @@ areas:
     short: Multi-Arm
     title: "Multi-Robotic-Arm Cooperative Manipulation"
     image: /files/jiaoyangli/images/bar.gif
+    video: /files/jiaoyangli/images/bar.mp4
+    thumb: /assets/img/research/bar.jpg
     alt: Multi-robotic-arm manipulation
     description: >-
       We aim to develop combined task planning, motion planning, and execution frameworks
@@ -60,6 +68,8 @@ areas:
     short: Environment Optimization
     title: "Environment Optimization for Fostering Agent Collaboration"
     image: /files/jiaoyangli/images/envopt-overview.gif
+    video: /files/jiaoyangli/images/envopt-overview.mp4
+    thumb: /assets/img/research/envopt-overview.jpg
     alt: Environment optimization overview
     description: >-
       While traditional research in multi-agent systems focuses on improving agents' algorithms under fixed environmental settings,
@@ -74,6 +84,8 @@ areas:
     short: Execution
     title: "From Plan to Reality: Robust Execution for Multi-Robot Systems"
     image: /files/jiaoyangli/images/sync-vs-async.gif
+    video: /files/jiaoyangli/images/sync-vs-async.mp4
+    thumb: /assets/img/research/sync-vs-async.jpg
     alt: Execution overview
     description: >-
       While state-of-the-art MAPF planners can generate collision-free paths for hundreds or even thousands of agents within seconds,
@@ -89,8 +101,10 @@ areas:
   - id: traffic
     short: Traffic Management
     title: "Intelligent Traffic Management"
-    image: /files/jiaoyangli/images/flatland.gif
-    alt: Traffic management
+    image: /files/jiaoyangli/images/PSL-crosswalk-loop.gif
+    video: /files/jiaoyangli/images/PSL-crosswalk-loop.mp4
+    thumb: /assets/img/research/PSL-crosswalk-loop.jpg
+    alt: Autonomous vehicles crossing an intersection
     description: >-
       We aim to develop intelligent planning systems to coordinate
       trains, airplanes, autonomous vehicle, etc. on complex road networks under uncertainty.
@@ -131,7 +145,12 @@ areas:
     {% for area in page.areas %}
     <section class="research-area" id="{{ area.id }}">
       <div class="research-area-media">
-        <img src="{{ area.image }}" alt="{{ area.alt }}" loading="lazy" />
+        {% if area.video %}
+          <video data-src="{{ area.video }}" poster="{{ area.thumb }}" muted loop playsinline preload="none"
+                 aria-label="{{ area.alt }}"></video>
+        {% else %}
+          <img src="{{ area.image }}" alt="{{ area.alt }}" loading="lazy" />
+        {% endif %}
       </div>
       <div class="research-area-content">
         <p class="research-area-index">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</p>
@@ -151,3 +170,23 @@ areas:
     {% endfor %}
   </div>
 </div>
+
+<script>
+(function () {
+  // Start each research video only when it scrolls near the screen.
+  var videos = document.querySelectorAll('.research-area-media video[data-src]');
+  function start(v) {
+    v.src = v.getAttribute('data-src');
+    v.removeAttribute('data-src');
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { io.unobserve(e.target); start(e.target); }
+    });
+  }, { rootMargin: '200px' });
+  videos.forEach(function (v) { io.observe(v); });
+})();
+</script>

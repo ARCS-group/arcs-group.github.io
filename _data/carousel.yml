@@ -1,4 +1,6 @@
 #- image:
+#  video:          # optional .mp4 shown instead of the image (much smaller than a GIF)
+#  link:           # optional page the slide title links to
 #  alt:
 #  title:
 #  caption:
@@ -11,23 +13,48 @@
   caption_style: "light"  # White text for dark backgrounds
 
 - image: "files/jiaoyangli/images/warehouse-5x.gif"
+  video: "/files/jiaoyangli/images/warehouse-5x.mp4"
   alt: "Warehouse Automation"
   title: "Warehouse Automation"
   caption: "Coordinating thousands of robots for goods transport"
   caption_style: "light"  # White text for dark backgrounds
 
 - image: "files/jiaoyangli/images/cubes-shelf.gif"
+  video: "/files/jiaoyangli/images/cubes-shelf.mp4"
   alt: "Multi-Robotic-Arm Motion Planning"
   title: "Multi-Robotic-Arm Motion Planning"
   caption_style: "light"  # White text for dark backgrounds
 
 - image: "files/jiaoyangli/images/faucet_assembly.gif"
+  video: "/files/jiaoyangli/images/faucet-assembly.mp4"
   alt: "Robotic Assembly"
   title: "Dual-Arm LEGO Assembly"
   caption: "Cooperative Assembly with multiple Manipulators"
   caption_style: "light"  # White text for dark backgrounds
 
 - image: "files/jiaoyangli/images/flatland.gif"
+  video: "/files/jiaoyangli/images/flatland.mp4"
   alt: "Flatland"
   title: "Railway Coordination"
   caption_style: "light"   # Dark text for light backgrounds
+
+- image: "/files/jingtianyan/ral26_smart/SMART.gif"
+  video: "/files/jingtianyan/ral26_smart/SMART.mp4"
+  alt: "Robots in the SMART realistic multi-agent testbed"
+  title: "SMART"
+  caption: "A scalable multi-agent realistic testbed (RA-L 2026)"
+  link: "https://jingtianyan.github.io/smart-docs/"
+
+- image: "/files/vaibhavsanjay/mrrd/mrrd_blender_small.gif"
+  video: "/files/vaibhavsanjay/mrrd/mrrd_blender_small.mp4"
+  alt: "Robots navigating among people in a shared space"
+  title: "Robots in Human-Shared Environments"
+  caption: "Diffusion for long-horizon multi-robot path planning (IROS 2026)"
+  link: "https://vaibhavsanjay.github.io/MRRD-Website/"
+
+- image: "/files/philiphuang/prompt-to-product.gif"
+  video: "/files/philiphuang/prompt-to-product.mp4"
+  alt: "Generating an assembly design from a text prompt and building it with two robot arms"
+  title: "Prompt-to-Product"
+  caption: "Generative assembly via bimanual manipulation (RA Magazine 2026)"
+  link: "https://prompt2product.github.io/"

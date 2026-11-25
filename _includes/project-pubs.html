@@ -2,7 +2,7 @@
   "Relevant publications" toggle for the research overview pages.
   Either list papers by key, in order (numbered [1], [2], ... so the text can
   cite them):   {% include project-pubs.html keys="LiIJCAI21,LiAAAI22" %}
-  or by tag (every paper with any of the tags, newest first):
+  or by tag (every paper or preprint with any of the tags, preprints first):
                 {% include project-pubs.html tags="envopt-physical,envopt-virtual" %}
   If the page sets `section-dates: true`, the span from the oldest to the
   newest paper in the list is shown under the section's heading ("2019–2025").
@@ -26,7 +26,8 @@
     {% endfor %}
   {% else %}
     {% assign pp_tags = include.tags | split: "," %}
-    {% for pub in site.data.pubs %}
+    {% assign pp_all = site.data.preprints | concat: site.data.pubs %}
+    {% for pub in pp_all %}
       {% assign pp_match = false %}
       {% for t in pp_tags %}{% if pub.tags contains t %}{% assign pp_match = true %}{% endif %}{% endfor %}
       {% if pp_match %}

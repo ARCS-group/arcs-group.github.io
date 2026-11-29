@@ -366,7 +366,7 @@
   venue: IROS
   pages: 14111-14117
   year: 2025
-  thumbnail: null  # Save to /files/[your-folder]/
+  thumbnail: /files/jiaoyangli/thumbnails/TangIROS25decbs.jpg
   doi: 10.1109/IROS60139.2025.11246148        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   tags: [mapf]
   links:   # You can add additional links not listed below
@@ -406,7 +406,7 @@
   venue: IROS
   pages: 8645-8651
   year: 2025
-  thumbnail: null  # Save to /files/[your-folder]/
+  thumbnail: /files/jiaoyangli/thumbnails/TangIROS25railgun.jpg
   doi: 10.1109/IROS60139.2025.11247527        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   tags: [mapf-policy]
   links:   # You can add additional links not listed below
@@ -657,6 +657,7 @@
   venue: AAAI
   pages: 23343-23350
   year: 2025
+  thumbnail: /files/jiaoyangli/thumbnails/WangAAAI25.jpg
   doi: 10.1609/aaai.v39i22.34501
   tags: [mapf]
   award: Oral
@@ -775,6 +776,7 @@
   venue: SoCS
   pages: 134-142
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/TangSoCS24.jpg
   doi: 10.1609/socs.v17i1.31551
   tags: [warehouse]
   links:
@@ -787,6 +789,7 @@
   venue: ICAPS
   pages: 201-209
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/FengICAPS24.jpg
   doi: 10.1609/icaps.v34i1.31477
   tags: [warehouse, execution]
   links:
@@ -892,6 +895,7 @@
   venue: AAAI
   pages: 20674-20682
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/ChenAAAI24.jpg
   doi: 10.1609/aaai.v38i18.30054
   tags: [warehouse]
   links:
@@ -937,6 +941,7 @@
   volume: 47,
   pages: 1537-1558
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangAR23.jpg
   doi: 10.1007/s10514-023-10148-y
   tags: [arm]
 
@@ -997,6 +1002,7 @@
   venue: ICAPS
   pages: 384-392
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/ShenICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27217
   tags: [mapf]
   links:
@@ -1008,6 +1014,7 @@
   venue: ICAPS
   pages: 361-369
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/RenICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27214
   tags: [mapf]
   links:
@@ -1020,6 +1027,7 @@
   venue: ICAPS
   pages: 128-137
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/GeICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27187
   tags: [mapf]
   links:
@@ -1031,6 +1039,7 @@
   venue: ICAPS
   pages: 189-197
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/HuangICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27194
   award: Best Student Paper Honorable Mention
   tags: [warehouse]
@@ -1065,6 +1074,7 @@
   venue: IROS
   pages: 9964-9971
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/XuIROS22.jpg
   doi: 10.1109/IROS47612.2022.9981785
 
 - key: ZhangCASE22
@@ -1073,6 +1083,7 @@
   venue: CASE
   pages: 2102-2109
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangCASE22.jpg
   tags: [arm]
   doi: 10.1109/CASE49997.2022.9926661
 
@@ -1100,6 +1111,7 @@
   venue: SoCS
   pages: 38-46
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ChenSoCS22.jpg
   doi: 10.1609/socs.v15i1.21750
   tags: [mamp]
   links:
@@ -1111,6 +1123,7 @@
   venue: SoCS
   pages: 249-253
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangSoCS22mutex.jpg
   doi: 10.1609/socs.v15i1.21776
   tags: [mamp]
 
@@ -1130,6 +1143,7 @@
   venue: AAMAS
   pages: 1464-1472
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangAAMAS22.jpg
   publisher: https://dl.acm.org/doi/abs/10.5555/3535850.3536013
   links:
     Code: https://github.com/HanZhang39/MAPF-PC
@@ -1140,6 +1154,7 @@
   venue: AAAI
   pages: 10256-10265
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI22.jpg
   doi: 10.1609/aaai.v36i9.21266
   links:
     Code: https://github.com/Jiaoyang-Li/MAPF-LNS2
@@ -1158,6 +1173,7 @@
   venue: AAAI
   pages: 9386-9395
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/LeetAAAI22.jpg
   tags: [mapf]
   doi: 10.1609/aaai.v36i9.21170
 
@@ -1191,6 +1207,7 @@
   volume: 301
   pages: 103574
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAIJ21.jpg
   doi: 10.1016/j.artint.2021.103574
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1248,6 +1265,7 @@
   venue: AAAI
   pages: 12353-12362
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI21eecbs.jpg
   doi: 10.1609/aaai.v35i14.17466
   links:
     Code: https://github.com/Jiaoyang-Li/EECBS
@@ -1291,6 +1309,7 @@
   venue: AAAI
   pages: 12267-12274
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/ChenAAAI21robust.jpg
   doi: 10.1609/aaai.v35i14.17456
   links:
     Code: https://github.com/nobodyczcz/Lazy-Train-and-K-CBS
@@ -1300,6 +1319,7 @@
   authors: [Han Zhang, Mingze Yao, Ziang Liu, Jiaoyang Li, Lucas Terr, Shao-Hung Chan, T. K. Satish Kumar, Sven Koenig]
   venue: ICAPS Workshop on Hierarchical Planning
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangHPLAN21.jpg
   tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/2021-HPLAN.pdf
@@ -1324,6 +1344,7 @@
   volume: 133
   pages: 275-301
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/Laurent21.jpg
   publisher: http://proceedings.mlr.press/v133/laurent21a.html
   tags: [traffic]
   bib: >
@@ -1352,6 +1373,7 @@
   authors: [Shao-Hung Chan, Jiaoyang Li, Daniel Harabor, Peter J. Stuckey, Graeme Gange, Liron Cohen, Sven Koenig]
   venue: IJCAI Workshop on Multi-Agent Path Finding
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/ChanWoMAPF20.jpg
   tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/ChanWoMAPF20.pdf
@@ -1369,6 +1391,7 @@
   venue: IJCAI
   pages: 4062-4068
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/AtzmonIJCAI20.jpg
   tags: [mapf]
   doi: 10.24963/ijcai.2020/562
   links:
@@ -1387,6 +1410,7 @@
   venue: IJCAI
   pages: 4084-4090
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/BoyarskiIJCAI20.jpg
   tags: [mapf]
   doi: 10.24963/ijcai.2020/565
   links:
@@ -1400,6 +1424,7 @@
   venue: ICAPS
   pages: 193-201
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/LiICAPS20.jpg
   doi: 10.1609/icaps.v30i1.6661
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1419,6 +1444,7 @@
   venue: ICAPS
   pages: 323-332
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangICAPS20.jpg
   award: Outstanding Student Paper
   doi: 10.1609/icaps.v30i1.6677
   links:
@@ -1459,6 +1485,7 @@
   venue: PRIMA
   pages: 248-258
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/SurynekPRIMA20.jpg
   doi: 10.1007/978-3-030-69322-0_16
 
 ############### 2019 ##################
@@ -1518,6 +1545,7 @@
   venue: ICAPS
   pages: 279-283
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/LiICAPS19disjoint.jpg
   tags: [mapf]
   doi: 10.1609/icaps.v29i1.3487
   links:
@@ -1530,6 +1558,7 @@
   venue: AAMAS
   pages: 1152-1160
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/LiuAAMAS19.jpg
   publisher: https://dl.acm.org/doi/10.5555/3306127.3331816
 
 - key: LiAAAI19symmetry
@@ -1569,6 +1598,7 @@
   venue: AAAI
   pages: 7643-7650
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/MaAAAI19.jpg
   doi: 10.1609/aaai.v33i01.33017643
   links:
       Code: https://github.com/Jiaoyang-Li/PBS
@@ -1599,6 +1629,7 @@
   venue: ICAPS
   pages: 83-87
   year: 2018
+  thumbnail: /files/jiaoyangli/thumbnails/FelnerICAPS18.jpg
   doi: 10.1609/icaps.v28i1.13883
   links:
       Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1611,4 +1642,5 @@
   venue: AAMAS
   pages: 837-845
   year: 2017
+  thumbnail: /files/jiaoyangli/thumbnails/MaAAMAS17.jpg
   publisher: https://dl.acm.org/doi/10.5555/3091125.3091243

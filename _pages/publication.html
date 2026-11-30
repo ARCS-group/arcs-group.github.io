@@ -2,68 +2,184 @@
 layout: default
 title: "Publications"
 permalink: /publications/
+share-description: "Publications from the ARCS Lab on multi-agent path finding, multi-robot coordination, and planning for large robot teams."
+
+# Research-area filter chips. `tags` are publication tags from _data/pubs.yml;
+# the `id` can be linked to directly, e.g. /publications/?area=warehouse
+areas:
+  - id: mapf
+    label: MAPF
+    tags: [mapf, mapf-policy]
+  - id: warehouse
+    label: Warehouses
+    tags: [warehouse]
+  - id: mamp
+    label: Heterogeneous Teams
+    tags: [mamp]
+  - id: arm
+    label: Multi-Arm
+    tags: [arm]
+  - id: envopt
+    label: Environment Optimization
+    tags: [envopt-physical, envopt-virtual]
+  - id: execution
+    label: Execution
+    tags: [execution]
+  - id: traffic
+    label: Traffic Management
+    tags: [traffic]
 ---
 
-{% assign years = (2017..2026) | reverse %}
 {% assign highlighted_names = "" %}
 {% assign display_links = "true" %}
+{% assign years = site.data.pubs | group_by: "year" | sort: "name" | reverse %}
 
-<div class="page-wrapper">
-    <h1> Publications </h1>
+<div class="page-wrapper pubs-page">
+  <header class="pubs-hero">
+    <p class="research-eyebrow">ARCS Lab · Publications</p>
+    <h1>Publications</h1>
+    <p class="pubs-lead">
+      Papers on multi-agent path finding, multi-robot coordination, and planning for large robot teams.
+      For the most complete and up-to-date list, see
+      <a href="https://scholar.google.com/citations?hl=en&tzom=300&user=kUVJywwAAAAJ">Google Scholar</a>.
+    </p>
+  </header>
 
-    <div  class = "info-wrapper">
-        The most accurate list of publications can be found on
-        <a href="https://scholar.google.com/citations?hl=en&tzom=300&user=kUVJywwAAAAJ">Google Scholar</a>.
+  <div class="pubs-toolbar">
+    <div class="pubs-search">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input type="search" id="pubs-search" placeholder="Search titles, authors, venues…"
+             aria-label="Search publications" autocomplete="off">
     </div>
+    <div class="pubs-filters" role="group" aria-label="Filter by research area">
+      <button type="button" class="pubs-filter is-active" data-area="">All</button>
+      {% for area in page.areas %}
+        <button type="button" class="pubs-filter" data-area="{{ area.id }}"
+                data-tags="{{ area.tags | join: ' ' }}">{{ area.label }}</button>
+      {% endfor %}
+    </div>
+  </div>
 
-    <nav class="page-nav">
-        {% for year in years %}
-            <a href="#year{{ year }}">{{ year }}</a>
-        {% endfor %}
-        <a href="#thesis">Thesis</a>
-    </nav>
+  <nav class="page-nav pubs-year-nav" aria-label="Jump to year">
+    <a href="#preprints">Preprints</a>
+    {% for y in years %}
+      <a href="#year{{ y.name }}">{{ y.name }}</a>
+    {% endfor %}
+    <a href="#thesis">Thesis</a>
+  </nav>
 
-
+  <section class="pubs-year" id="preprints">
     <h2>Preprints</h2>
     <div class="publications-container">
-        {% for pub in site.data.preprints %}
-            {% include pub-thumbnail.html %}
-        {% endfor %}
+      {% for pub in site.data.preprints %}
+        {% include pub-thumbnail.html %}
+      {% endfor %}
     </div>
+  </section>
 
-    {% for year in years %}
-        <h2>{{ year }}</h2><a id="year{{ year }}"></a>
-        <div class="publications-container">
-            {% for pub in site.data.pubs %}
-                {% if pub.year == year %}
-                    {% include pub-thumbnail.html %}
-                {% endif %}
-            {% endfor %}
-        </div>
-        <!-- Return to Top Button -->
-        <div class="return-top-container">
-          <a href="#top" class="btn-return-top" aria-label="Return to top">
-            <i class="fas fa-arrow-up"></i> Back to Top
+  {% for y in years %}
+  <section class="pubs-year" id="year{{ y.name }}">
+    <h2>{{ y.name }}</h2>
+    <div class="publications-container">
+      {% for pub in y.items %}
+        {% include pub-thumbnail.html %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  <section class="pubs-year" id="thesis">
+    <h2>PhD Thesis</h2>
+    <div class="publications-container">
+      <div class="pub-item pub-entry" data-tags="mapf"
+           data-search="efficient and effective techniques for large-scale multi-agent path finding jiaoyang li phd thesis university of southern california">
+        <div class="pub-thumbnail">
+          <a href="/publications/LiPhD22">
+            <img src="/assets/img/robot-red.png" alt="PhD thesis thumbnail" loading="lazy" decoding="async">
           </a>
         </div>
-    {% endfor %}
+        <div class="pub-content">
+          <h3 class="pub-title">
+            <a class="pub-title-link" href="/publications/LiPhD22">Efficient and Effective Techniques for Large-Scale Multi-Agent Path Finding</a>.
+            <span class="pub-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Best Dissertation Awards by ICAPS, AAMAS, and USC Viterbi School of Engineering</span>
+          </h3>
+          <p class="pub-authors">Jiaoyang Li.</p>
+          <p class="pub-meta"><i>PhD thesis, Department of Computer Science, University of Southern California, Los Angeles (California)</i>, 2022.</p>
+          <div class="pub-actions">
+            <a href="#bibtex-LiPhD22" class="pub-link pub-button" data-bs-toggle="collapse"
+               aria-expanded="false" aria-controls="bibtex-LiPhD22">BibTeX</a>
+            <a href="/files/jiaoyangli/phd-thesis-final.pdf" class="pub-link pub-button">PDF</a>
+          </div>
+          <div id="bibtex-LiPhD22" class="collapse bibtex-content">
+            <pre class="mt-2 p-3 rounded bg-light"><code>@phdthesis{LiPhD22,
+  title     = {Efficient and Effective Techniques for Large-Scale Multi-Agent Path Finding},
+  author    = {Jiaoyang Li},
+  school    = {University of Southern California},
+  year      = {2022}
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <h2>PhD Thesis</h2><a id="thesis"></a>
-    <ul>
-        <li>
-            <a href="/publications/LiPhD22">Efficient and Effective Techniques for Large-Scale Multi-Agent Path Finding</a>.
-            (<b>Best Dissertation Awards by ICAPS, AAMAS, and USC Viterbi School of Engineering</b>)<br/>
-            Jiaoyang Li.<br/>
-            <i>PhD thesis, Department of Computer Science, University of Southern California, Los Angeles (California)</i>, 2022.<br/>
-            [<a href="javascript:void(0)" onclick="(function(target, id) { if ($('#' + id).css('display') == 'block') { $('#' + id).hide('fast'); $(target).text('bibtex') } else { $('#' + id).show('fast'); $(target).text('bibtex▲') } })(this, 'bibtex-LiPhD22');">bibtex</a>]
-            [<a href="/files/jiaoyangli/phd-thesis-final.pdf">pdf</a>]
-            <div id="bibtex-LiPhD22" style="display:none; font-size:small">
-                <pre>@phdthesis{LiPhD22,
-      title     = {Efficient and Effective Techniques for Large-Scale Multi-Agent Path Finding},
-      author    = {Jiaoyang Li},
-      school    = {University of Southern California},
-      year      = {2022}
-    }</pre></div>
-        </li>
-    </ul>
+  <p class="pubs-empty" id="pubs-empty" hidden>No publications match your search.</p>
+
+  <a href="#top" class="pubs-to-top" id="pubs-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </a>
 </div>
+
+<script>
+(function () {
+  var input = document.getElementById('pubs-search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.pubs-filter'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.pubs-page .pub-item'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.pubs-year'));
+  var empty = document.getElementById('pubs-empty');
+  var activeTags = null;
+
+  function apply() {
+    var terms = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    entries.forEach(function (el) {
+      var hay = el.getAttribute('data-search') || '';
+      var tags = (el.getAttribute('data-tags') || '').split(' ');
+      var ok = terms.every(function (t) { return hay.indexOf(t) !== -1; }) &&
+               (!activeTags || activeTags.some(function (t) { return tags.indexOf(t) !== -1; }));
+      el.hidden = !ok;
+      if (ok) shown++;
+    });
+    sections.forEach(function (s) {
+      s.hidden = !s.querySelector('.pub-item:not([hidden])');
+    });
+    empty.hidden = shown > 0;
+  }
+
+  function setArea(chip, updateUrl) {
+    chips.forEach(function (c) { c.classList.toggle('is-active', c === chip); });
+    var tags = chip.getAttribute('data-tags');
+    activeTags = tags ? tags.split(' ') : null;
+    apply();
+    if (updateUrl && window.history.replaceState) {
+      var area = chip.getAttribute('data-area');
+      history.replaceState(null, '', area ? '?area=' + area : location.pathname);
+    }
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () { setArea(c, true); });
+  });
+  input.addEventListener('input', apply);
+
+  var params = new URLSearchParams(location.search);
+  var initial = chips.filter(function (c) { return c.getAttribute('data-area') === params.get('area'); })[0];
+  if (params.get('q')) input.value = params.get('q');
+  if (initial) setArea(initial, false); else if (params.get('q')) apply();
+
+  var toTop = document.getElementById('pubs-to-top');
+  function onScroll() { toTop.classList.toggle('is-visible', window.scrollY > 600); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>

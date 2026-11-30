@@ -86,8 +86,8 @@
   authors: [Vaibhav Sanjay, Yorai Shaoul, Jiaoyang Li]
   venue: IROS
   year: 2026
-  thumbnail: /files/vaibhavsanjay/mrrd/mrrd_blender_small.gif
-  tags: [mapf]
+  thumbnail: /files/vaibhavsanjay/mrrd/mrrd_blender_small.mp4
+  tags: [mapf, mamp]
   links:
     arXiv: https://arxiv.org/abs/2607.09911
     Code: https://github.com/VaibhavSanjay/mrrd
@@ -192,7 +192,8 @@
   venue: ICAPS
   pages: 95-103
   year: 2026
-  thumbnail: /files/srikargouru/mwrp.gif  # Save to /files/[your-folder]/
+  thumbnail: /files/srikargouru/mwrp.mp4
+  tags: [mamp]
   award: null
   doi: 10.1609/icaps.v36i1.42818        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   links:   # You can add additional links not listed below
@@ -365,7 +366,7 @@
   venue: IROS
   pages: 14111-14117
   year: 2025
-  thumbnail: null  # Save to /files/[your-folder]/
+  thumbnail: /files/jiaoyangli/thumbnails/TangIROS25decbs.jpg
   doi: 10.1109/IROS60139.2025.11246148        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   tags: [mapf]
   links:   # You can add additional links not listed below
@@ -405,7 +406,7 @@
   venue: IROS
   pages: 8645-8651
   year: 2025
-  thumbnail: null  # Save to /files/[your-folder]/
+  thumbnail: /files/jiaoyangli/thumbnails/TangIROS25railgun.jpg
   doi: 10.1109/IROS60139.2025.11247527        # doi is shown in bibtex and used as the link to the publisher site when the publisher field is not defined
   tags: [mapf-policy]
   links:   # You can add additional links not listed below
@@ -656,6 +657,7 @@
   venue: AAAI
   pages: 23343-23350
   year: 2025
+  thumbnail: /files/jiaoyangli/thumbnails/WangAAAI25.jpg
   doi: 10.1609/aaai.v39i22.34501
   tags: [mapf]
   award: Oral
@@ -686,6 +688,21 @@
   links:
     arXiv: https://arxiv.org/abs/2504.07841
   abstract: PIBT is a popular Multi-Agent Path Finding (MAPF) method at the core of many state-of-the-art MAPF methods including LaCAM, CS-PIBT, and WPPL. The main utility of PIBT is that it is a very fast and effective single-step MAPF solver and can return a collision-free single-step solution for hundreds of agents in less than a millisecond. However, the main drawback of PIBT is that it is extremely greedy in respect to its priorities and thus leads to poor solution quality. Additionally, PIBT cannot use all the planning time that might be available to it and returns the first solution it finds. We thus develop Anytime PIBT, which quickly finds a one-step solution identically to PIBT but then continuously improves the solution in an anytime manner. We prove that Anytime PIBT converges to the optimal solution given sufficient time. We experimentally validate that Anytime PIBT can rapidly improve single-step solution quality within milliseconds and even find the optimal single-step action. However, we interestingly find that improving the single-step solution quality does not have a significant effect on full-horizon solution costs.
+
+- key: Shaoul25
+  title: "Collaborative Multi-Robot Non-Prehensile Manipulation via Flow-Matching Co-Generation"
+  site: https://gco-paper.github.io/
+  authors: [Yorai Shaoul, Zhe Chen, Mohamed Naveed Gul Mohamed, Federico Pecora, Maxim Likhachev, Jiaoyang Li]
+  venue: arXiv
+  year: 2025
+  eprint: arXiv:2511.10874
+  thumbnail: /files/yoraishaoul/gco-slalom.mp4
+  tags: [mamp]
+  links:
+    Project: https://gco-paper.github.io/
+    arXiv: https://arxiv.org/abs/2511.10874
+  abstract: >-
+    Coordinating a team of robots to reposition multiple objects in cluttered environments requires reasoning jointly about where robots should establish contact, how to manipulate objects once contact is made, and how to navigate safely and efficiently at scale. Prior approaches typically fall into two extremes -- either learning the entire task or relying on privileged information and hand-designed planners -- both of which struggle to handle diverse objects in long-horizon tasks. To address these challenges, we present a unified framework for collaborative multi-robot, multi-object non-prehensile manipulation that integrates flow-matching co-generation with anonymous multi-robot motion planning. Within this framework, a generative model co-generates contact formations and manipulation trajectories from visual observations, while a novel motion planner conveys robots at scale. Crucially, the same planner also supports coordination at the object level, assigning manipulated objects to larger target structures and thereby unifying robot- and object-level reasoning within a single algorithmic framework. Experiments in challenging simulated environments demonstrate that our approach outperforms baselines in both motion planning and manipulation tasks, highlighting the benefits of generative co-design and integrated planning for scaling collaborative manipulation to complex multi-agent, multi-object settings. Visit gco-paper.github.io for code and demonstrations.
 
 ############### 2024 ##################
 - key: ZhangIJCAI24
@@ -759,6 +776,7 @@
   venue: SoCS
   pages: 134-142
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/TangSoCS24.jpg
   doi: 10.1609/socs.v17i1.31551
   tags: [warehouse]
   links:
@@ -771,6 +789,7 @@
   venue: ICAPS
   pages: 201-209
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/FengICAPS24.jpg
   doi: 10.1609/icaps.v34i1.31477
   tags: [warehouse, execution]
   links:
@@ -876,6 +895,7 @@
   venue: AAAI
   pages: 20674-20682
   year: 2024
+  thumbnail: /files/jiaoyangli/thumbnails/ChenAAAI24.jpg
   doi: 10.1609/aaai.v38i18.30054
   tags: [warehouse]
   links:
@@ -921,6 +941,7 @@
   volume: 47,
   pages: 1537-1558
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangAR23.jpg
   doi: 10.1007/s10514-023-10148-y
   tags: [arm]
 
@@ -930,6 +951,7 @@
   venue: MRS
   pages: 8-14
   year: 2023
+  tags: [warehouse]
   doi: 10.1109/MRS60187.2023.10416794
   award: Best Paper Finalist
   links:
@@ -943,6 +965,7 @@
   volume: 322,
   pages: 103950
   year: 2023
+  tags: [mapf]
   doi: 10.1016/j.artint.2023.103950
 
 - key: ZhangIJCAI23
@@ -968,6 +991,7 @@
   venue: ICAPS
   pages: 254-258
   year: 2023
+  tags: [mapf]
   doi: 10.1609/icaps.v33i1.27202
   links:
     Code: https://github.com/ed-lam/bcp-mapf
@@ -978,6 +1002,7 @@
   venue: ICAPS
   pages: 384-392
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/ShenICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27217
   tags: [mapf]
   links:
@@ -989,6 +1014,7 @@
   venue: ICAPS
   pages: 361-369
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/RenICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27214
   tags: [mapf]
   links:
@@ -1001,6 +1027,7 @@
   venue: ICAPS
   pages: 128-137
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/GeICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27187
   tags: [mapf]
   links:
@@ -1012,6 +1039,7 @@
   venue: ICAPS
   pages: 189-197
   year: 2023
+  thumbnail: /files/jiaoyangli/thumbnails/HuangICAPS23.jpg
   doi: 10.1609/icaps.v33i1.27194
   award: Best Student Paper Honorable Mention
   tags: [warehouse]
@@ -1022,6 +1050,7 @@
   venue: AAAI
   pages: 11578-11585
   year: 2023
+  thumbnail: /files/jiaoyangli/images/PSL-crosswalk-loop.mp4
   doi: 10.1609/aaai.v37i10.26368
   tags: [traffic, mamp]
   links:
@@ -1045,6 +1074,7 @@
   venue: IROS
   pages: 9964-9971
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/XuIROS22.jpg
   doi: 10.1109/IROS47612.2022.9981785
 
 - key: ZhangCASE22
@@ -1053,6 +1083,8 @@
   venue: CASE
   pages: 2102-2109
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangCASE22.jpg
+  tags: [arm]
   doi: 10.1109/CASE49997.2022.9926661
 
 - key: VaramballySoCS22
@@ -1061,6 +1093,7 @@
   venue: SoCS
   pages: 190-198
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/VaramballySoCS22.jpg
   doi: 10.1609/socs.v15i1.21767
   tags: [warehouse, mamp]
 
@@ -1078,6 +1111,7 @@
   venue: SoCS
   pages: 38-46
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ChenSoCS22.jpg
   doi: 10.1609/socs.v15i1.21750
   tags: [mamp]
   links:
@@ -1089,6 +1123,7 @@
   venue: SoCS
   pages: 249-253
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangSoCS22mutex.jpg
   doi: 10.1609/socs.v15i1.21776
   tags: [mamp]
 
@@ -1098,6 +1133,7 @@
   venue: ICRA
   pages: 10731-10737
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhongICRA22.mp4
   doi: 10.1109/ICRA46639.2022.9812020
 
 - key: ZhangAAMAS22
@@ -1107,6 +1143,7 @@
   venue: AAMAS
   pages: 1464-1472
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangAAMAS22.jpg
   publisher: https://dl.acm.org/doi/abs/10.5555/3535850.3536013
   links:
     Code: https://github.com/HanZhang39/MAPF-PC
@@ -1117,6 +1154,7 @@
   venue: AAAI
   pages: 10256-10265
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI22.jpg
   doi: 10.1609/aaai.v36i9.21266
   links:
     Code: https://github.com/Jiaoyang-Li/MAPF-LNS2
@@ -1135,6 +1173,8 @@
   venue: AAAI
   pages: 9386-9395
   year: 2022
+  thumbnail: /files/jiaoyangli/thumbnails/LeetAAAI22.jpg
+  tags: [mapf]
   doi: 10.1609/aaai.v36i9.21170
 
 - key: ChanAAAI22
@@ -1143,6 +1183,7 @@
   venue: AAAI
   pages: 9313-9322
   year: 2022
+  tags: [mapf]
   doi: 10.1609/aaai.v36i9.21162
 
 - key: Chen22
@@ -1166,6 +1207,7 @@
   volume: 301
   pages: 103574
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAIJ21.jpg
   doi: 10.1016/j.artint.2021.103574
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1176,6 +1218,7 @@
   venue: IJCAI
   pages: 4127-4135
   year: 2021
+  thumbnail: /files/jiaoyangli/images/lns-framework.png
   doi: 10.24963/ijcai.2021/568
   links:
     Code: https://github.com/Jiaoyang-Li/MAPF-LNS
@@ -1192,6 +1235,7 @@
   venue: ICAPS
   pages: 477-485
   year: 2021
+  thumbnail: /files/jiaoyangli/images/flatland.mp4
   award: "Winner of the NeurIPS'20 Flatland Challenge; ICAPS Best System Demonstration Award"
   doi: 10.1609/icaps.v31i1.15994
   tags: [traffic]
@@ -1212,6 +1256,7 @@
   venue: ICAPS
   pages: 385-395
   year: 2021
+  tags: [mapf]
   doi: 10.1609/icaps.v31i1.15984
 
 - key: LiAAAI21eecbs
@@ -1220,6 +1265,7 @@
   venue: AAAI
   pages: 12353-12362
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI21eecbs.jpg
   doi: 10.1609/aaai.v35i14.17466
   links:
     Code: https://github.com/Jiaoyang-Li/EECBS
@@ -1231,6 +1277,7 @@
   venue: AAAI
   pages: 11272-11281
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/LiAAAI21lifelong.mp4
   doi: 10.1609/aaai.v35i13.17344
   links:
     Code: https://github.com/Jiaoyang-Li/RHCR
@@ -1249,6 +1296,7 @@
   venue: AAAI
   pages: 11237-11245
   year: 2021
+  thumbnail: /files/jiaoyangli/images/3Dmaze.mp4
   doi: 10.1609/aaai.v35i13.17340
   tags: [mamp]
   links:
@@ -1261,6 +1309,7 @@
   venue: AAAI
   pages: 12267-12274
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/ChenAAAI21robust.jpg
   doi: 10.1609/aaai.v35i14.17456
   links:
     Code: https://github.com/nobodyczcz/Lazy-Train-and-K-CBS
@@ -1270,6 +1319,8 @@
   authors: [Han Zhang, Mingze Yao, Ziang Liu, Jiaoyang Li, Lucas Terr, Shao-Hung Chan, T. K. Satish Kumar, Sven Koenig]
   venue: ICAPS Workshop on Hierarchical Planning
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangHPLAN21.jpg
+  tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/2021-HPLAN.pdf
   short_version:
@@ -1293,6 +1344,7 @@
   volume: 133
   pages: 275-301
   year: 2021
+  thumbnail: /files/jiaoyangli/thumbnails/Laurent21.jpg
   publisher: http://proceedings.mlr.press/v133/laurent21a.html
   tags: [traffic]
   bib: >
@@ -1321,6 +1373,8 @@
   authors: [Shao-Hung Chan, Jiaoyang Li, Daniel Harabor, Peter J. Stuckey, Graeme Gange, Liron Cohen, Sven Koenig]
   venue: IJCAI Workshop on Multi-Agent Path Finding
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/ChanWoMAPF20.jpg
+  tags: [mapf]
   links:
     Preprint: https://jiaoyang-li.github.io/files/ChanWoMAPF20.pdf
   bib: >
@@ -1337,6 +1391,8 @@
   venue: IJCAI
   pages: 4062-4068
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/AtzmonIJCAI20.jpg
+  tags: [mapf]
   doi: 10.24963/ijcai.2020/562
   links:
     IJCAI long talk: https://www.ijcai.org/proceedings/2020/video/26952
@@ -1348,24 +1404,27 @@
     pages: 121-122
     url: https://doi.org/10.1609/socs.v11i1.18518
 
-- key: BoyarskiIJCAI2020
+- key: BoyarskiIJCAI20
   title: Iterative-Deepening Conflict-Based Search
   authors: [Eli Boyarski, Ariel Felner, Daniel Harabor, Peter J. Stuckey, Liron Cohen, Jiaoyang Li, Sven Koenig]
   venue: IJCAI
   pages: 4084-4090
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/BoyarskiIJCAI20.jpg
+  tags: [mapf]
   doi: 10.24963/ijcai.2020/565
   links:
     Code: https://github.com/eli-b/idcbs
     Long talk: https://www.ijcai.org/proceedings/2020/video/26666
     Short talk: https://www.ijcai.org/proceedings/2020/video/25406
 
-- key: LiICAPS2020
+- key: LiICAPS20
   title: New Techniques for Pairwise Symmetry Breaking in Multi-Agent Path Finding
   authors: [Jiaoyang Li, Graeme Gange, Daniel Harabor, Peter J. Stuckey, Hang Ma, Sven Koenig]
   venue: ICAPS
   pages: 193-201
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/LiICAPS20.jpg
   doi: 10.1609/icaps.v30i1.6661
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1385,6 +1444,7 @@
   venue: ICAPS
   pages: 323-332
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/ZhangICAPS20.jpg
   award: Outstanding Student Paper
   doi: 10.1609/icaps.v30i1.6677
   links:
@@ -1397,6 +1457,7 @@
   venue: AAMAS
   pages: 726-734
   year: 2020
+  thumbnail: /files/jiaoyangli/images/formation-tight-4x.mp4
   publisher: https://dl.acm.org/doi/abs/10.5555/3398761.3398848
   links:
     Slides: /files/slides/AAMAS20-MAiF.pdf
@@ -1424,6 +1485,7 @@
   venue: PRIMA
   pages: 248-258
   year: 2020
+  thumbnail: /files/jiaoyangli/thumbnails/SurynekPRIMA20.jpg
   doi: 10.1007/978-3-030-69322-0_16
 
 ############### 2019 ##################
@@ -1433,6 +1495,7 @@
   venue: IJCAI
   pages: 442-449
   year: 2019
+  thumbnail: /files/jiaoyangli/images/heuristics.png
   doi: 10.24963/ijcai.2019/63
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1449,6 +1512,7 @@
   authors: [Jiaoyang Li, Han Zhang, Mimi Gong, Zi Liang, Weizi Liu, Zhongyi Tong, Liangchen Yi, Robert Morris, Corina Pasareanu, Sven Koenig]
   venue: AIAA
   year: 2019
+  thumbnail: /files/jiaoyangli/images/airport-2x.mp4
   doi: 10.2514/6.2019-2930
   tags: [traffic]
   links:
@@ -1460,6 +1524,8 @@
   venue: SoCS
   pages: 151-159
   year: 2019
+  thumbnail: /files/jiaoyangli/images/benchmark.png
+  tags: [mapf]
   doi: 10.1609/socs.v10i1.18510
 
 - key: LiICAPS19fastmap
@@ -1468,6 +1534,7 @@
   venue: ICAPS
   pages: 273-278
   year: 2019
+  thumbnail: /files/jiaoyangli/images/3d-fastmap.png
   doi: 10.1609/icaps.v29i1.3488
   links:
     Slides: /files/slides/ICAPS19-FastMap.pdf
@@ -1478,6 +1545,8 @@
   venue: ICAPS
   pages: 279-283
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/LiICAPS19disjoint.jpg
+  tags: [mapf]
   doi: 10.1609/icaps.v29i1.3487
   links:
     Poster: /files/posters/disjoint-poster.pdf
@@ -1489,6 +1558,7 @@
   venue: AAMAS
   pages: 1152-1160
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/LiuAAMAS19.jpg
   publisher: https://dl.acm.org/doi/10.5555/3306127.3331816
 
 - key: LiAAAI19symmetry
@@ -1497,6 +1567,7 @@
   venue: AAAI
   pages: 6087-6095
   year: 2019
+  thumbnail: /files/jiaoyangli/images/rectangle.png
   doi: 10.1609/aaai.v33i01.33016087
   links:
     Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1514,6 +1585,7 @@
   venue: AAAI
   pages: 7627-7634
   year: 2019
+  thumbnail: /files/jiaoyangli/images/large-agent.png
   doi: 10.1609/aaai.v33i01.33017627
   tags: [mamp]
   links:
@@ -1526,6 +1598,7 @@
   venue: AAAI
   pages: 7643-7650
   year: 2019
+  thumbnail: /files/jiaoyangli/thumbnails/MaAAAI19.jpg
   doi: 10.1609/aaai.v33i01.33017643
   links:
       Code: https://github.com/Jiaoyang-Li/PBS
@@ -1542,6 +1615,7 @@
   venue: IJCAI
   pages: 417-423
   year: 2018
+  tags: [mapf]
   publisher: https://dl.acm.org/doi/abs/10.5555/3304415.3304475
   short_version:
     venue: AAMAS
@@ -1555,6 +1629,7 @@
   venue: ICAPS
   pages: 83-87
   year: 2018
+  thumbnail: /files/jiaoyangli/thumbnails/FelnerICAPS18.jpg
   doi: 10.1609/icaps.v28i1.13883
   links:
       Code: https://github.com/Jiaoyang-Li/CBSH2-RTC
@@ -1567,4 +1642,5 @@
   venue: AAMAS
   pages: 837-845
   year: 2017
+  thumbnail: /files/jiaoyangli/thumbnails/MaAAMAS17.jpg
   publisher: https://dl.acm.org/doi/10.5555/3091125.3091243

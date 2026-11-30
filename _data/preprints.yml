@@ -14,6 +14,19 @@
 #  links:     # You can add additional links not listed below
 #    arXiv: null
 #  abstract: null
+- key: Huang2026cuArms
+  title: "cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation"
+  site: https://cuarms.github.io/
+  authors: [Philip Huang, Fabio Ramos, Jiaoyang Li, Caelan Garrett, Lars Johannsmeier]
+  venue: arXiv
+  year: 2026
+  eprint: arXiv:2610.36250
+  thumbnail: /files/philiphuang/cuarms.mp4
+  tags: [arm, mamp]
+  links:
+    arXiv: https://arxiv.org/abs/2610.36250
+  abstract: "Multi-arm manipulation has the potential to dramatically improve the throughput, efficiency, and dexterity of many manipulation tasks. Recent work coordinates multiple robot arms in a shared workcell by allocating and scheduling tasks for greater parallelism, jointly planning multi-arm motions, or directly learning multi-arm policies. So far, these approaches are either too slow, rely on domain-specific assumptions, or scale poorly with the number of robots and task horizon. Thus, we introduce cuArms, a conflict-based planner co-designed with GPU parallelism that efficiently decomposes the search space using reusable multi-modal roadmaps for individual robots and resolves conflicts and deadlocks through a lazy search. To jointly optimize task assignment, schedules, motions, and manipulation skills, we integrate a high-level scheduler that proposes candidate skeletons for cuArms to ground into coordinated manipulation plans. Experimental results show that our method establishes a new state of the art, with real-time initial solutions and anytime improvements in both motion quality and scheduling, without days of domain-specific training required by learning approaches. Videos of both simulated and real-world industrial tasks are available on https://cuarms.github.io/."
+
 - key: Yan2026ExecTimeNet
   title: "From Discrete Plans to Real-World Execution: A World-Model-Driven Framework for Execution-Aware Multi-Agent Path Finding"
   site: https://jingtianyan.github.io/publication/2026-06-21-exectimenet

@@ -1,41 +1,152 @@
 ---
-layout: page
+layout: default
 title: ARCS Lab
 title-img: "/assets/img/avatar-arcs.png"
 subtitle: Empowering robots to collaborate intelligently and efficiently
 ---
 
-<div id="frontpageCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="false">
-  <div class="carousel-inner">
-    {% for item in site.data.carousel %}
-    <div class="carousel-item {% if forloop.first %}active{% endif %} position-relative">
-      <div class="ratio ratio-16x9 bg-secondary">
-        <img src="{{ item.image }}"
-             class="img-fluid top-50 start-50 position-absolute translate-middle"
-             style="max-height: 100%; width: auto; object-fit: contain;"
-             loading="eager"
-             alt="{{ item.image_alt }}">
-      </div>
-      <div class="carousel-caption d-none d-md-block caption-{{ item.caption_style | default: 'light' }}">
-        <h5>{{ item.title }}</h5>
-        <p>{{ item.caption }}</p>
-      </div>
+{% assign research_page = site.pages | where: "permalink", "/research/" | first %}
+
+<div class="page-wrapper home-page">
+  <header class="home-hero">
+    <p class="research-eyebrow">Carnegie Mellon University · Robotics Institute</p>
+    <h1>ARCS Lab</h1>
+    <p class="home-tagline">{{ page.subtitle }}</p>
+    <p class="research-lead">
+      The <b>Artificial Intelligence for Robot Coordination at Scale (ARCS) Lab</b> at the
+      <a href="https://www.ri.cmu.edu">Carnegie Mellon University (CMU) Robotics Institute</a>
+      brings together researchers to address the challenges of multi-robot collaboration.
+      Our research focuses on developing planning and learning methods for
+      large teams of autonomous agents to accomplish collaborative tasks intelligently in dynamic environments.
+    </p>
+    <div class="home-actions">
+      <a class="home-btn" href="/research/">Research Areas</a>
+      <a class="home-btn" href="/members/">Members</a>
+      <a class="home-btn" href="/publications/">Publications</a>
     </div>
-    {% endfor %}
+  </header>
+
+  <div id="frontpageCarousel" class="carousel slide carousel-fade home-carousel"
+       data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="false">
+    <div class="carousel-indicators">
+      {% for item in site.data.carousel %}
+        <button type="button" data-bs-target="#frontpageCarousel" data-bs-slide-to="{{ forloop.index0 }}"
+                {% if forloop.first %}class="active" aria-current="true"{% endif %}
+                aria-label="{{ item.title | default: item.alt }}"></button>
+      {% endfor %}
+    </div>
+    <div class="carousel-inner">
+      {% for item in site.data.carousel %}
+      {% assign img_src = item.image %}
+      {% assign img_first = img_src | slice: 0 %}
+      {% unless img_src contains "://" or img_first == "/" %}{% assign img_src = "/" | append: img_src %}{% endunless %}
+      <div class="carousel-item {% if forloop.first %}active{% endif %}">
+        <div class="home-slide">
+          {% if item.video %}
+            <video data-src="{{ item.video }}" muted loop playsinline preload="none"
+                   aria-label="{{ item.alt | default: item.image_alt }}"></video>
+          {% elsif forloop.first %}
+            <img src="{{ img_src }}" alt="{{ item.alt | default: item.image_alt }}" fetchpriority="high">
+          {% else %}
+            <img data-src="{{ img_src }}" alt="{{ item.alt | default: item.image_alt }}">
+          {% endif %}
+        </div>
+        {% if item.title or item.caption %}
+        <div class="home-slide-caption">
+          {% if item.title %}<h2>{% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>{% endif %}
+          {% if item.caption %}<p>{{ item.caption }}</p>{% endif %}
+        </div>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#frontpageCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#frontpageCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
   </div>
-  <!-- Controls -->
-  <button class="carousel-control-prev" type="button" data-bs-target="#frontpageCarousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon"></span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#frontpageCarousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon"></span>
-  </button>
+
+  {% if research_page.areas %}
+  <section class="home-section">
+    <div class="home-section-head">
+      <h2>Research Areas</h2>
+      <a href="/research/">All research<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="home-area-grid">
+      {% for area in research_page.areas %}
+        <a class="home-area" href="/research/#{{ area.id }}">
+          <span class="home-area-media"><img src="{{ area.thumb | default: area.image }}" alt="{{ area.alt }}" loading="lazy" decoding="async"></span>
+          <span class="home-area-title">{{ area.title }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="home-section">
+    <div class="home-section-head">
+      <h2>Recent Publications</h2>
+      <a href="/publications/">All publications<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <ul class="home-pubs">
+      {% for pub in site.data.pubs limit: 4 %}
+        {% if pub.site %}{% assign pub_link = pub.site %}{% else %}{% assign pub_link = "/publications/" | append: pub.key %}{% endif %}
+        {% assign venue = site.data.venues[pub.venue] %}
+        <li>
+          <a class="home-pub-title" href="{{ pub_link }}">{{ pub.title }}</a>
+          <span class="home-pub-authors">{{ pub.authors | join: ", " }}</span>
+          <span class="home-pub-venue">{{ venue.short_name | default: venue.name | default: pub.venue }} {{ pub.year }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
 </div>
 
-<p>
-  The <b>Artificial Intelligence for Robot Coordination at Scale (ARCS) Lab</b> at the
-  <a href="https://www.ri.cmu.edu">Carnegie Mellon University (CMU) Robotics Institute</a>
-  brings together researchers to address the challenges of multi-robot collaboration.
-  Our research focuses on developing planning and learning methods for
-  large teams of autonomous agents to accomplish collaborative tasks intelligently in dynamic environments.
-</p>
+<script>
+(function () {
+  // Load each slide's image or video just before it is shown, so the page
+  // only downloads the first slide up front.
+  var carousel = document.getElementById('frontpageCarousel');
+  if (!carousel) return;
+  var items = carousel.querySelectorAll('.carousel-item');
+
+  // Don't stretch small videos far past their real size, which makes them
+  // blurry: cap them at 1.2x and center them on the dark background.
+  var MAX_UPSCALE = 1.2;
+  carousel.querySelectorAll('.home-slide video').forEach(function (v) {
+    v.addEventListener('loadedmetadata', function () {
+      if (v.videoWidth < 700) {
+        v.style.maxWidth = Math.round(v.videoWidth * MAX_UPSCALE) + 'px';
+        v.style.maxHeight = Math.round(v.videoHeight * MAX_UPSCALE) + 'px';
+        v.classList.add('is-small');
+      }
+    });
+  });
+
+  function load(i) {
+    var el = items[i] && items[i].querySelector('[data-src]');
+    if (!el) return;
+    el.src = el.getAttribute('data-src');
+    el.removeAttribute('data-src');
+    if (el.tagName === 'VIDEO') {
+      var p = el.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+  }
+  carousel.addEventListener('slide.bs.carousel', function (e) {
+    load(e.to);
+    var v = items[e.to] && items[e.to].querySelector('video[src]');
+    if (v) {
+      v.currentTime = 0;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    load((e.to + 1) % items.length);
+  });
+  window.addEventListener('load', function () { load(1); });
+})();
+</script>

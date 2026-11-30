@@ -1,0 +1,48 @@
+{% comment %}
+  "Relevant publications" toggle for the research overview pages.
+  Either list papers by key, in order (numbered [1], [2], ... so the text can
+  cite them):   {% include project-pubs.html keys="LiIJCAI21,LiAAAI22" %}
+  or by tag (every paper or preprint with any of the tags, preprints first):
+                {% include project-pubs.html tags="envopt-physical,envopt-virtual" %}
+  If the page sets `section-dates: true`, the span from the oldest to the
+  newest paper in the list is shown under the section's heading ("2019–2025").
+  Add `ongoing=true` for a topic still in progress ("2021–present").
+  Set `pub-numbers: false` on a page whose text links papers by name, to drop
+  the [1], [2], ... labels from its keyed lists.
+{% endcomment %}
+{% assign highlighted_names = "" %}
+{% assign pp_latest = 0 %}
+{% assign pp_earliest = 9999 %}
+{% capture pp_items %}
+  {% if include.keys %}
+    {% assign pp_keys = include.keys | split: "," %}
+    {% for pp_key in pp_keys %}
+      {% assign pub = site.data.pubs | where: "key", pp_key | first %}
+      {% unless pub %}{% assign pub = site.data.preprints | where: "key", pp_key | first %}{% endunless %}
+      {% if pub %}
+        {% assign pp_year = pub.year | plus: 0 %}{% if pp_year > pp_latest %}{% assign pp_latest = pp_year %}{% endif %}{% if pp_year < pp_earliest %}{% assign pp_earliest = pp_year %}{% endif %}
+        {% include pub-thumbnail.html %}
+      {% endif %}
+    {% endfor %}
+  {% else %}
+    {% assign pp_tags = include.tags | split: "," %}
+    {% assign pp_all = site.data.preprints | concat: site.data.pubs %}
+    {% for pub in pp_all %}
+      {% assign pp_match = false %}
+      {% for t in pp_tags %}{% if pub.tags contains t %}{% assign pp_match = true %}{% endif %}{% endfor %}
+      {% if pp_match %}
+        {% assign pp_year = pub.year | plus: 0 %}{% if pp_year > pp_latest %}{% assign pp_latest = pp_year %}{% endif %}{% if pp_year < pp_earliest %}{% assign pp_earliest = pp_year %}{% endif %}
+        {% include pub-thumbnail.html %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endcapture %}
+{% if page.section-dates and pp_latest > 0 %}
+<p class="research-section-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i>{% if include.ongoing %}{{ pp_earliest }}&ndash;present{% elsif pp_earliest == pp_latest %}{{ pp_latest }}{% else %}{{ pp_earliest }}&ndash;{{ pp_latest }}{% endif %}</p>
+{% endif %}
+<details class="research-publications project-pubs{% if include.keys and page.pub-numbers != false %} is-numbered{% endif %}">
+  <summary>Relevant publications</summary>
+  <div class="publications-container">
+    {{ pp_items }}
+  </div>
+</details>

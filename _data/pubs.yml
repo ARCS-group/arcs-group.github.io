@@ -60,6 +60,39 @@
   abstract: >-
     Multi-Robot Motion Planning in continuous environments, where robots must generate dynamically feasible, collision-free trajectories, is challenging due to the combinatorial growth of the joint trajectory space and the difficulty of enforcing dynamic feasibility and hard safety constraints. Recent approaches recast trajectory planning as probabilistic inference, sampling from a posterior over trajectories using diffusion models whose score functions are learned from demonstration data. While showing promising performance, these approaches are limited: they often rely on sizable demonstration datasets and struggle to rigorously enforce dynamics and hard safety constraints during sampling. To this end, we introduce Model-Based Diffusion Optimal Control (MDOC), a model-based diffusion planner that efficiently produces dynamically feasible trajectories without relying on data. Crucially, we show that MDOC's safety mechanism -- combining known dynamics models with Control Barrier Function-constrained projections -- naturally scales to multi-robot planning settings through Conflict-Based Search. Across simulation experiments, this integrated method consistently outperforms representative baseline planners in sample efficiency, geometric smoothness, and success rate, while reducing computation time and producing collision-free trajectories.
 
+- key: MishaniIROS26SRMP
+  title: "SRMP: Search-Based Robot Motion Planning Library"
+  site: https://srmp.readthedocs.io/en/latest/
+  authors: [Itamar Mishani, Yorai Shaoul, Ramkumar Natarajan, Jiaoyang Li, Maxim Likhachev]
+  equal_contributions: [Itamar Mishani, Yorai Shaoul, Ramkumar Natarajan]
+  venue: IROS
+  pages: 9509-9516
+  year: 2026
+  thumbnail: https://imishani.github.io/assets/img/publication_preview/srmp_gif.webp
+  doi: 10.1109/IROS61738.2026.11777206
+  tags: [arm, mamp]
+  links:
+    arXiv: https://arxiv.org/abs/2509.25352
+    PDF: https://arxiv.org/pdf/2509.25352
+    Project: https://srmp.readthedocs.io/en/latest/
+  abstract: >-
+    Motion planning is a critical component in any robotic system. Over the years, powerful tools
+    like the Open Motion Planning Library (OMPL) have been developed, offering numerous motion
+    planning algorithms. However, existing frameworks often struggle to deliver the level of
+    predictability and repeatability demanded by high-stakes applications—ranging from ensuring
+    safety in industrial environments to the creation of high-quality motion datasets for robot
+    learning. Complementing existing tools, we introduce SRMP (Search-based Robot Motion Planning),
+    a new software framework tailored for robotic manipulation. SRMP distinguishes itself by
+    generating consistent and reliable trajectories, and is the first software tool to offer motion
+    planning algorithms for multi-robot manipulation tasks. SRMP easily integrates with major
+    simulators, including MuJoCo, Sapien, Genesis, and PyBullet via a Python and C++ API. SRMP
+    includes a dedicated MoveIt! plugin that enables immediate deployment on robot hardware and
+    seamless integration with existing pipelines. Through extensive evaluations, we demonstrate in
+    this paper that SRMP not only meets the rigorous demands of industrial and safety-critical
+    applications but also sets a new standard for consistency in motion planning across diverse
+    robotic systems. Visit [srmp.readthedocs.io](https://srmp.readthedocs.io) for SRMP documentation
+    and tutorials.
+
 - key: ZhouIROS26
   title: "LAMP: Long-Horizon Adaptive Manipulation Planning for Multi-Robot Collaboration in Cluttered Space"
   site: https://multi-robot-lamp.github.io/
